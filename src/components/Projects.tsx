@@ -152,7 +152,7 @@ export default function Projects() {
             </h3>
 
             <p className="mt-4 text-sm sm:text-base text-ink-dark/90 leading-relaxed">
-              {selectedProject.description}
+              {selectedProject.overview}
             </p>
 
             {/* Scope & Objectives */}
