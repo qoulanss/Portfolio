@@ -161,7 +161,7 @@ export default function Projects() {
                 Project Scope & Objectives
               </h4>
               <ul className="mt-3 space-y-2.5">
-                {selectedProject.objectives.map((obj, index) => (
+               {selectedProject.features.map((obj, index) => (
                   <li
                     key={index}
                     className="flex items-start gap-2.5 text-sm text-ink-muted"
@@ -190,17 +190,16 @@ export default function Projects() {
               </div>
             </div>
 
-            {/* Footer Actions */}
+          {/* Footer Actions */}
             <div className="mt-8 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-end gap-3">
-              {selectedProject.repoUrl && (
+              {selectedProject.projectUrl && (
                 <a
-                  href={selectedProject.repoUrl}
+                  href={selectedProject.projectUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-navy-deep text-white hover:bg-brand-primary text-sm font-semibold transition-colors"
                 >
-                  <FolderGit2 className="w-4 h-4" />
-                  <span>View Repository</span>
+                  <span>View Project</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               )}

@@ -275,3 +275,99 @@ export const certifications: CertificationItem[] = [
     isPlaceholder: false,
   },
 ];
+export interface SkillItem {
+  name: string;
+  description: string;
+  iconName: string;
+}
+
+export interface ToolItem {
+  name: string;
+  category: string;
+  iconName: string;
+}
+
+// =========================================================
+// SKILLS & TOOLS
+// =========================================================
+export const technicalSkills: SkillItem[] = [
+  {
+    name: "System Analysis & Design",
+    description:
+      "Analyzing business workflows, requirements modeling, and designing structured information systems.",
+    iconName: "Network",
+  },
+  {
+    name: "Data Analytics & Visualization",
+    description:
+      "Processing datasets, extracting actionable insights, and presenting clear analytical reports.",
+    iconName: "BarChart3",
+  },
+  {
+    name: "Web & Frontend Development",
+    description:
+      "Building responsive, modern web interfaces and database-driven information systems.",
+    iconName: "Code2",
+  },
+  {
+    name: "UI/UX & Brand Design",
+    description:
+      "Designing intuitive user interfaces, visual identities, and engaging publication assets.",
+    iconName: "Layout",
+  },
+  {
+    name: "Database Management",
+    description:
+      "Structuring relational databases, SQL querying, and maintaining data integrity.",
+    iconName: "Database",
+  },
+  {
+    name: "Financial Budgeting & Reporting",
+    description:
+      "Managing organizational cash flow records, budget allocation, and transparent financial reports.",
+    iconName: "Wallet",
+  },
+];
+
+export const toolsList: ToolItem[] = [
+  {
+    name: "Figma",
+    category: "UI/UX & Prototyping",
+    iconName: "Figma",
+  },
+  {
+    name: "VS Code",
+    category: "Code Editor",
+    iconName: "Code2",
+  },
+  {
+    name: "MySQL",
+    category: "Database",
+    iconName: "Database",
+  },
+  {
+    name: "Git & GitHub",
+    category: "Version Control",
+    iconName: "GitBranch",
+  },
+  {
+    name: "Canva",
+    category: "Graphic Design",
+    iconName: "Palette",
+  },
+  {
+    name: "Microsoft Excel",
+    category: "Data & Finance",
+    iconName: "FileSpreadsheet",
+  },
+  {
+    name: "Notion / Docs",
+    category: "Editorial & Documentation",
+    iconName: "FileText",
+  },
+  {
+    name: "CapCut / Premiere",
+    category: "Media & Video",
+    iconName: "Film",
+  },
+];
