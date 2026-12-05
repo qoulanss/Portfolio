@@ -11,6 +11,13 @@ export interface ProjectItem {
   projectUrl?: string;
 }
 
+export interface ExperienceVisualDoc {
+  title: string;
+  imageUrl: string;
+  caption?: string;
+  url?: string;
+}
+
 export interface ExperienceProjectItem {
   title: string;
   description: string;
@@ -202,7 +209,36 @@ export const experiences: ExperienceItem[] = [
       },
     ],
     highlights: "Delivered visual design and publication materials for September MIPA.",
-    visualDocs: [],
+    visualDocs: [
+      {
+        title: "Awarding Ceremony Publication — September MIPA",
+        imageUrl: "/images/experience/september-mipa-awarding.png",
+        caption:
+          "Designed the event publication to announce and celebrate the winners of September MIPA through its awarding ceremony.",
+        url: "https://www.instagram.com/reel/DRJ3KgCiew4/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      },
+      {
+        title: "Organizational Structure — September MIPA",
+        imageUrl: "/images/experience/september-mipa-struktur.png",
+        caption:
+          "Designed an organizational structure visual presenting the committee members and their respective roles.",
+        url: "https://www.instagram.com/p/DS1cxx4CSmc/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      },
+      {
+        title: "Guest Star Announcement Poster",
+        imageUrl: "/images/experience/september-mipa-gueststar.png",
+        caption:
+          "Created the main promotional poster introducing the guest star featured in September MIPA.",
+        url: "https://www.instagram.com/p/DQ8nNZJCTNV/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      },
+      {
+        title: "September MIPA After Movie",
+        imageUrl: "/images/experience/september-mipa-aftermovie.png",
+        caption:
+          "Presented the event highlights and memorable moments through an after-movie video recap.",
+        url: "https://www.instagram.com/reel/Damk2N6JU36/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      },
+    ],
     certificateTitle: "Certificate of Committee — September MIPA",
     certificateUrl:
       "https://drive.google.com/file/d/1KB9srz3JUsshW6kUpwWbxx02HSiyTuOa/view?usp=sharing",
