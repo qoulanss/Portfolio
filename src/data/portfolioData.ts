@@ -1,3 +1,4 @@
+
 export interface ProjectItem {
   id: string;
   projectNumber: string;
@@ -8,6 +9,12 @@ export interface ProjectItem {
   description: string;
   shortDescription: string;
   overview: string;
+
+  contributions?: string[];
+  responsibilities?: string[];
+  challenges?: string;
+  outcomes?: string;
+
   skills: string[];
   tools: string[];
   features: string[];
@@ -18,6 +25,7 @@ export interface ProjectItem {
   detailUrl?: string;
   projectUrl?: string;
 }
+
 
 export interface ExperienceProjectItem {
   title: string;
@@ -120,39 +128,74 @@ export const PROJECT_LINKS = {
 // =========================================================
 // 4 PROYEK UTAMA (FIRA, SIDDR, STORA, NARVION)
 // =========================================================
+
 export const projects: ProjectItem[] = [
+  // =========================================================
+  // PROJECT 01 — FIRA
+  // =========================================================
   {
     id: "fira-fintech",
     projectNumber: "PROJECT 01",
-    title: "FIRA",
+    title: "FIRA — Financial Intelligence & Recommendation Assistant",
     category: "AI & FinTech Solution",
-    role: "Frontend Developer & UI Designer",
-    myRole: "Frontend Developer & UI Designer",
+    role: "Frontend Developer & UI/UX Designer",
+    myRole: "Frontend Developer & UI/UX Designer",
+
     description:
-      "Pengembangan antarmuka aplikasi asisten keuangan berbasis AI yang dirancang untuk membantu pengguna memahami kondisi keuangan, mengelola anggaran, serta mengeksplorasi rekomendasi finansial melalui fitur interaktif.",
+      "An AI-powered personal finance application designed to help users understand their financial conditions, manage budgets, and explore financial recommendations through interactive features and visual insights.",
+
     shortDescription:
-      "Pengembangan antarmuka aplikasi asisten keuangan berbasis AI yang dirancang untuk membantu pengguna memahami kondisi keuangan, mengelola anggaran, serta mengeksplorasi rekomendasi finansial melalui fitur interaktif.",
+      "Designing and developing the frontend experience of an AI-powered financial assistant, focusing on intuitive interfaces, financial dashboards, and interactive budgeting features.",
+
     overview:
-      "Pengembangan antarmuka aplikasi asisten keuangan berbasis AI yang dirancang untuk membantu pengguna memahami kondisi keuangan, mengelola anggaran, serta mengeksplorasi rekomendasi finansial melalui fitur interaktif.",
+      "FIRA (Financial Intelligence & Recommendation Assistant) is an AI-powered personal finance application designed to support smarter financial management. The platform brings together financial monitoring, budgeting, intelligent recommendations, and financial planning through an integrated digital experience.",
+
+    contributions: [
+      "Designed user interfaces and user flows to create an intuitive financial management experience.",
+      "Developed responsive frontend components and interactive application layouts.",
+      "Implemented financial dashboard interfaces and data visualization elements.",
+      "Integrated frontend components with backend API services.",
+    ],
+
+    responsibilities: [
+      "Designed UI/UX layouts and prototypes using Figma.",
+      "Translated design concepts into functional frontend interfaces.",
+      "Developed responsive components for desktop and mobile experiences.",
+      "Implemented dashboard layouts and financial data visualizations.",
+      "Supported API integration and frontend-backend communication.",
+    ],
+
+    challenges:
+      "Presenting financial information and multiple AI-powered features within a clear and accessible interface. This was approached through structured dashboard layouts, visual hierarchy, and user-centered interface design.",
+
+    outcomes:
+      "Contributed to the development of an interactive financial assistant interface that brings together financial dashboards, budgeting, and financial planning features in one platform.",
+
     skills: [
       "Frontend Development",
       "UI/UX Design",
-      "Figma",
+      "Responsive Web Design",
       "API Integration",
       "Data Visualization",
+      "Dashboard Development",
     ],
+
     tools: [
-      "Frontend Development",
-      "UI/UX Design",
       "Figma",
-      "API Integration",
-      "Data Visualization",
+      "Visual Studio Code",
+      "Git",
+      "GitHub",
     ],
+
     features: [
-      "Interactive financial overview dashboard",
-      "Expense and budget categorization interface",
-      "Responsive layout across desktop and mobile devices",
+      "Interactive Financial Overview Dashboard",
+      "Smart Auditor",
+      "Financial Twin",
+      "AI Budgeting",
+      "What-If Financial Simulator",
+      "Financial Goal Planner",
     ],
+
     image: "/images/projects/fira.png",
     thumbnail: "/images/projects/fira.png",
     liveUrl: PROJECT_LINKS.FIRA.liveUrl,
@@ -160,40 +203,74 @@ export const projects: ProjectItem[] = [
     detailUrl: PROJECT_LINKS.FIRA.detailUrl,
     projectUrl: PROJECT_LINKS.FIRA.liveUrl,
   },
+
+  // =========================================================
+  // PROJECT 02 — SIDDR
+  // =========================================================
   {
     id: "sistem-informasi-desa-durian-runtuh",
     projectNumber: "PROJECT 02",
     title: "Sistem Informasi Desa Durian Runtuh (SIDDR)",
-    category: "Information Systems & Web Development",
-    role: "Backend & System Developer",
-    myRole: "Backend & System Developer",
+    category: "Information Systems & Full-Stack Web Development",
+    role: "Frontend & Backend Developer",
+    myRole: "Frontend Developer, Backend Developer & Database Management",
+
     description:
-      "Pengembangan sistem informasi desa berbasis web untuk mendukung pengelolaan informasi dan layanan administrasi desa. Berkontribusi dalam pengembangan backend, pengelolaan basis data, serta integrasi fungsi sistem.",
+      "A web-based village information system developed to support digital information management and administrative services. The project involves frontend development, backend implementation, database management, and system integration.",
+
     shortDescription:
-      "Pengembangan sistem informasi desa berbasis web untuk mendukung pengelolaan informasi dan layanan administrasi desa. Berkontribusi dalam pengembangan backend, pengelolaan basis data, serta integrasi fungsi sistem.",
+      "Developing a web-based village information system through frontend implementation, backend functionality, and structured database management.",
+
     overview:
-      "Pengembangan sistem informasi desa berbasis web untuk mendukung pengelolaan informasi dan layanan administrasi desa. Berkontribusi dalam pengembangan backend, pengelolaan basis data, serta integrasi fungsi sistem.",
-    skills: [
-      "PHP",
-      "MySQL",
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "Backend Development",
+      "Sistem Informasi Desa Durian Runtuh (SIDDR) is a web-based information system designed to support village information management and administrative activities. The system integrates user interfaces, application logic, and database operations to organize village-related information within a centralized platform.",
+
+    contributions: [
+      "Contributed to both frontend and backend development of the village information system.",
+      "Developed user interfaces for information access and administrative functionality.",
+      "Implemented server-side functionality and application logic.",
+      "Managed database structures and integrated data operations with application features.",
     ],
+
+    responsibilities: [
+      "Developed website interfaces using HTML, CSS, and JavaScript.",
+      "Implemented backend functionality using PHP.",
+      "Managed relational databases using MySQL.",
+      "Integrated frontend components with backend processes.",
+      "Supported structured data storage, retrieval, and management.",
+      "Maintained application functionality and system integration.",
+    ],
+
+    challenges:
+      "Ensuring effective communication between frontend interfaces, backend processes, and database operations. This was addressed through structured application logic, database integration, and systematic development of system components.",
+
+    outcomes:
+      "Contributed to an integrated village information system that connects frontend interfaces, backend functionality, and database management to support digital information and administrative services.",
+
+    skills: [
+      "Frontend Development",
+      "Backend Development",
+      "Full-Stack Web Development",
+      "Database Management",
+      "Database Integration",
+      "System Development",
+    ],
+
     tools: [
       "PHP",
       "MySQL",
       "JavaScript",
-      "HTML",
-      "CSS",
-      "Backend Development",
+      "HTML5",
+      "CSS3",
+      "Visual Studio Code",
     ],
+
     features: [
-      "Village resident data management module",
-      "Public information and announcement portal",
-      "Database integration for structured administrative records",
+      "Village Information Management",
+      "Administrative Data Management",
+      "Public Information and Announcements",
+      "Database-Driven Application Functionality",
     ],
+
     image: "/images/projects/SIDDDR.png",
     thumbnail: "/images/projects/SIDDDR.png",
     liveUrl: PROJECT_LINKS.SIDDR.liveUrl,
@@ -201,33 +278,73 @@ export const projects: ProjectItem[] = [
     detailUrl: PROJECT_LINKS.SIDDR.detailUrl,
     projectUrl: PROJECT_LINKS.SIDDR.liveUrl,
   },
+
+  // =========================================================
+  // PROJECT 03 — STORA
+  // =========================================================
   {
     id: "stora-web-development",
     projectNumber: "PROJECT 03",
     title: "Stora",
-    category: "Web Development",
-    role: "Frontend Developer",
-    myRole: "Frontend Developer",
+    category: "Web Development & UI/UX Design",
+    role: "Frontend Developer & UI/UX Designer",
+    myRole: "Frontend Developer & UI/UX Designer",
+
     description:
-      "Berkontribusi dalam pengembangan sisi frontend Stora, termasuk implementasi antarmuka berdasarkan rancangan visual dan penyusunan tampilan agar pengalaman pengguna lebih terstruktur.",
+      "A web application project focused on creating a structured and user-friendly digital experience through UI/UX design and frontend development.",
+
     shortDescription:
-      "Berkontribusi dalam pengembangan sisi frontend Stora, termasuk implementasi antarmuka berdasarkan rancangan visual dan penyusunan tampilan agar pengalaman pengguna lebih terstruktur.",
+      "Designing user interfaces and developing responsive frontend components to create a consistent, accessible, and user-friendly web experience.",
+
     overview:
-      "Berkontribusi dalam pengembangan sisi frontend Stora, termasuk implementasi antarmuka berdasarkan rancangan visual dan penyusunan tampilan agar pengalaman pengguna lebih terstruktur.",
+      "Stora is a web application project that combines interface design and frontend implementation. The development process focuses on translating visual concepts into functional web pages while maintaining consistency, responsiveness, and usability throughout the application.",
+
+    contributions: [
+      "Contributed to UI/UX design and frontend development.",
+      "Translated interface concepts into functional web components.",
+      "Developed structured layouts and responsive page elements.",
+      "Maintained visual consistency across the application's interface.",
+    ],
+
+    responsibilities: [
+      "Designed user interfaces and page layouts.",
+      "Developed frontend components based on design requirements.",
+      "Translated visual concepts into functional web interfaces.",
+      "Implemented responsive layouts for different screen sizes.",
+      "Maintained consistent styling and interface elements.",
+      "Refined page structure and user interaction patterns.",
+    ],
+
+    challenges:
+      "Maintaining consistency between visual design concepts and frontend implementation. This was approached through structured component development, consistent styling, and responsive layout implementation.",
+
+    outcomes:
+      "Contributed to a structured and responsive web application interface by combining UI/UX design principles with frontend development.",
+
     skills: [
+      "UI/UX Design",
       "Frontend Development",
+      "Wireframing",
+      "Prototyping",
+      "Responsive Web Design",
       "UI Implementation",
-      "Responsive Design",
     ],
+
     tools: [
-      "Frontend Development",
-      "UI Implementation",
-      "Responsive Design",
+      "Figma",
+      "Visual Studio Code",
+      "Git",
+      "GitHub",
     ],
+
     features: [
-      "Structured frontend interface implementation based on visual design",
-      "Responsive page layout across screen sizes",
+      "User-Centered Interface Design",
+      "Responsive Web Layout",
+      "Structured Page Navigation",
+      "Consistent Visual Components",
+      "Functional Frontend Implementation",
     ],
+
     image: "/images/projects/stora.png",
     thumbnail: "/images/projects/stora.png",
     liveUrl: PROJECT_LINKS.STORA.liveUrl,
@@ -235,38 +352,74 @@ export const projects: ProjectItem[] = [
     detailUrl: PROJECT_LINKS.STORA.detailUrl,
     projectUrl: PROJECT_LINKS.STORA.liveUrl,
   },
+
+  // =========================================================
+  // PROJECT 04 — NARVION
+  // =========================================================
   {
     id: "narvion-brand-business",
     projectNumber: "PROJECT 04",
     title: "NARVION — Digital Technology",
-    category: "Branding, Visual Identity & Business Planning",
-    role: "Brand Designer & Business Planner",
-    myRole: "Brand Designer & Business Planner",
+    category: "Business Concept & Brand Development",
+    role: "Business Concept Developer & Brand Designer",
+    myRole: "Business Planning, Brand Identity & Visual Design",
+
     description:
-      "Perancangan identitas brand untuk inisiatif perusahaan teknologi digital, mencakup pengembangan konsep bisnis, identitas visual, pemilihan warna, tipografi, serta perencanaan layanan teknologi.",
+      "A digital technology company concept developed through business planning, service structuring, and brand identity design. The project focuses on establishing a clear business direction and a consistent visual identity.",
+
     shortDescription:
-      "Perancangan identitas brand untuk inisiatif perusahaan teknologi digital, mencakup pengembangan konsep bisnis, identitas visual, pemilihan warna, tipografi, serta perencanaan layanan teknologi.",
+      "Developing a digital technology business concept and brand identity through business planning, service development, and visual branding.",
+
     overview:
-      "Perancangan identitas brand untuk inisiatif perusahaan teknologi digital, mencakup pengembangan konsep bisnis, identitas visual, pemilihan warna, tipografi, serta perencanaan layanan teknologi.",
-    skills: [
-      "Figma",
-      "Canva",
-      "Brand Identity",
-      "Visual Design",
-      "Business Planning",
+      "NARVION — Digital Technology is a business concept project focused on establishing a professional digital technology company identity. The project combines business concept development, service planning, brand positioning, and visual identity design to create a consistent foundation for the company's presentation.",
+
+    contributions: [
+      "Developed the company's business concept and positioning.",
+      "Contributed to business planning and digital technology service structuring.",
+      "Designed the brand's visual identity and creative direction.",
+      "Explored visual elements, including color palettes and typography.",
+      "Prepared company profile and business presentation materials.",
     ],
+
+    responsibilities: [
+      "Developed the business concept and company positioning.",
+      "Structured digital technology service offerings.",
+      "Designed and refined brand identity elements.",
+      "Selected color palettes and typography directions.",
+      "Created brand communication and presentation materials.",
+      "Organized business information into a professional company profile.",
+    ],
+
+    challenges:
+      "Establishing a distinctive brand identity while ensuring alignment between the company's business concept and service offerings. This was approached through visual exploration, consistent brand direction, and structured business planning.",
+
+    outcomes:
+      "Developed a digital technology company concept supported by a consistent brand identity, structured service offerings, and professional business presentation materials.",
+
+    skills: [
+      "Business Concept Development",
+      "Business Planning",
+      "Brand Identity Design",
+      "Visual Branding",
+      "Graphic Design",
+      "UI/UX Design",
+      "Creative Direction",
+    ],
+
     tools: [
       "Figma",
       "Canva",
-      "Brand Identity",
-      "Visual Design",
-      "Business Planning",
     ],
+
     features: [
-      "Brand identity concept, color system, and typography exploration",
-      "Digital technology service planning and business structuring",
-      "High-fidelity visual presentation and UI mockups",
+      "Business Concept and Company Positioning",
+      "Brand Identity and Visual Direction",
+      "Color Palette and Typography System",
+      "Digital Technology Service Planning",
+      "Company Profile Development",
+      "Business Presentation Design",
     ],
+
     image: "/images/projects/Narvion.png",
     thumbnail: "/images/projects/Narvion.png",
     liveUrl: PROJECT_LINKS.NARVION.liveUrl,
