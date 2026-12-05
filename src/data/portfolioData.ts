@@ -162,50 +162,50 @@ export const experiences: ExperienceItem[] = [
     type: "Committee & Design",
     role: "Publication, Decoration & Documentation (PDD)",
     organization: "September MIPA — Universitas Negeri Semarang",
-    period: "September 2025 - December 2025",
+    period: "September 2025 – December 2025",
     responsibilities: [
       "Designed visual publication assets, event posters, feeds, and digital media content for September MIPA.",
       "Documented event activities and maintained cohesive visual branding across publication channels.",
     ],
     projectsInRole: [
       {
-        title: "September MIPA Visual Identity & Social Media Campaign",
-        description:
-          "Created key visual assets, Instagram feeds, event posters, and stage/publication graphics for September MIPA.",
-        roleOrOutput: "Graphic Design & Visual Branding",
-      },
-      {
-        title: "Event Documentation & Recap Media",
-        description:
-          "Captured and curated visual documentation throughout the event series.",
-        roleOrOutput: "Documentation & Media Curation",
-      },
-    ],
-    highlights: "Delivered visual design and publication materials for September MIPA.",
-    visualDocs: [
-      {
         title: "Awarding Ceremony Publication — September MIPA",
-        imageUrl: "https://www.instagram.com/reel/DRJ3KgCiew4/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-        caption: "Designed the event publication to announce and celebrate the winners of September MIPA through its awarding ceremony.",
+        description:
+          "Designed the event publication to announce and celebrate the winners of September MIPA through its awarding ceremony.",
+        roleOrOutput: "Publication & Reels",
+        url: "https://www.instagram.com/reel/DRJ3KgCiew4/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        linkLabel: "View on Instagram",
       },
       {
         title: "Organizational Structure — September MIPA",
-        imageUrl: "https://www.instagram.com/p/DS1cxx4CSmc/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-        caption: "Designed an organizational structure visual presenting the committee members and their respective roles.",
+        description:
+          "Designed an organizational structure visual presenting the committee members and their respective roles.",
+        roleOrOutput: "Graphic Design & Feed",
+        url: "https://www.instagram.com/p/DS1cxx4CSmc/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        linkLabel: "View on Instagram",
       },
       {
         title: "Guest Star Announcement Poster",
-        imageUrl: "https://www.instagram.com/p/DQ8nNZJCTNV/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-        caption: "Created the main promotional poster introducing the guest star featured in September MIPA.",
+        description:
+          "Created the main promotional poster introducing the guest star featured in September MIPA.",
+        roleOrOutput: "Promotional Poster",
+        url: "https://www.instagram.com/p/DQ8nNZJCTNV/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        linkLabel: "View on Instagram",
       },
       {
         title: "September MIPA After Movie",
-        imageUrl: "https://www.instagram.com/reel/Damk2N6JU36/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-        caption: "Presented the event highlights and memorable moments through an after-movie video recap.",
+        description:
+          "Presented the event highlights and memorable moments through an after-movie video recap.",
+        roleOrOutput: "Documentation & Video Recap",
+        url: "https://www.instagram.com/reel/Damk2N6JU36/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        linkLabel: "View on Instagram",
       },
     ],
+    highlights: "Delivered visual design and publication materials for September MIPA.",
+    visualDocs: [],
     certificateTitle: "Certificate of Committee — September MIPA",
-    certificateUrl: "https://drive.google.com/file/d/1KB9srz3JUsshW6kUpwWbxx02HSiyTuOa/view?usp=sharing",
+    certificateUrl:
+      "https://drive.google.com/file/d/1KB9srz3JUsshW6kUpwWbxx02HSiyTuOa/view?usp=sharing",
   },
   {
     id: "exp-3",
