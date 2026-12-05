@@ -1,5 +1,12 @@
 import React from "react";
-import { Briefcase, Calendar, CheckCircle2 } from "lucide-react";
+import {
+  Briefcase,
+  Calendar,
+  CheckCircle2,
+  Award,
+  ExternalLink,
+  BookOpen,
+} from "lucide-react";
 import { experiences } from "@/data/portfolioData";
 import RevealOnScroll from "./RevealOnScroll";
 
@@ -67,14 +74,73 @@ export default function Experience() {
                     ))}
                   </ul>
 
-                  {/* Achievement / Highlight Note */}
-                  <div className="mt-5 pt-4 border-t border-slate-200/80">
+                  {/* Projects / Publications in Role (e.g. E-Zines) */}
+                  {exp.projectsInRole && exp.projectsInRole.length > 0 && (
+                    <div className="mt-6 pt-5 border-t border-slate-200/70">
+                      <h4 className="text-xs font-bold uppercase tracking-wider text-navy-deep flex items-center gap-1.5 mb-3">
+                        <BookOpen className="w-3.5 h-3.5 text-brand-primary" />
+                        <span>Works & Publications</span>
+                      </h4>
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                        {exp.projectsInRole.map((proj, pIdx) => (
+                          <div
+                            key={pIdx}
+                            className="p-4 rounded-xl bg-white border border-slate-200/80 flex flex-col justify-between gap-3"
+                          >
+                            <div>
+                              {proj.roleOrOutput && (
+                                <span className="inline-block text-[11px] font-semibold text-brand-primary bg-brand-light/70 px-2 py-0.5 rounded-md mb-1.5">
+                                  {proj.roleOrOutput}
+                                </span>
+                              )}
+                              <h5 className="font-heading text-sm font-bold text-ink-dark leading-snug">
+                                {proj.title}
+                              </h5>
+                              <p className="mt-1.5 text-xs text-ink-muted leading-relaxed">
+                                {proj.description}
+                              </p>
+                            </div>
+
+                            {proj.url && (
+                              <a
+                                href={proj.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-primary hover:text-navy-deep transition-colors w-fit"
+                              >
+                                <span>{proj.linkLabel || "View Work"}</span>
+                                <ExternalLink className="w-3.5 h-3.5" />
+                              </a>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Achievement / Highlight Note & Certificate Action */}
+                  <div className="mt-5 pt-4 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-3">
                     <p className="text-xs sm:text-sm text-ink-muted">
                       <span className="font-semibold text-navy-deep">
                         Key Contribution:{" "}
                       </span>
                       {exp.highlights}
                     </p>
+
+                    {exp.certificateUrl && (
+                      <a
+                        href={exp.certificateUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-navy-deep text-white hover:bg-brand-primary text-xs font-semibold transition-colors shrink-0"
+                      >
+                        <Award className="w-3.5 h-3.5" />
+                        <span>
+                          {exp.certificateTitle || "View Certificate"}
+                        </span>
+                        <ExternalLink className="w-3 h-3" />
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>

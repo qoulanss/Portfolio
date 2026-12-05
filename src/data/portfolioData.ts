@@ -219,7 +219,7 @@ export const experiences: ExperienceItem[] = [
       },
     ],
     certificateTitle: "Certificate of Committee — Bitcamp",
-    certificateUrl: "",
+    certificateUrl: "https://drive.google.com/file/d/1UTH_zlVIDXdtEUOy8SwWWfFGBWQAzxX4/view?usp=sharing",
   },
   {
     id: "exp-4",
@@ -259,8 +259,8 @@ export const experiences: ExperienceItem[] = [
     ],
     highlights: "Published engaging journalistic pieces and student-focused articles.",
     visualDocs: [],
-    certificateTitle: "",
-    certificateUrl: "",
+    certificateTitle: "Certificate of Participation",
+    certificateUrl: "https://drive.google.com/file/d/1ROdoIs-cY13WFvb8XmBnHLfddFGoX2gC/view?usp=sharing",
   },
 ];
 
@@ -271,7 +271,7 @@ export const certifications: CertificationItem[] = [
     issuer: "Oracle",
     issuedDate: "2025",
     validUntil: "2027",
-    certificateUrl: "#",
+    certificateUrl: "https://drive.google.com/file/d/1qF4R_2kY3ny0504O-i55O6SP9ve1cpjL/view?usp=sharing",
     isPlaceholder: false,
   },
 ];
