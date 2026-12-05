@@ -97,7 +97,7 @@ export const projects: ProjectItem[] = [
       "Expense and budget categorization interface",
       "Responsive layout across desktop and mobile devices",
     ],
-    projectUrl: "",
+    projectUrl: "https://fira-financial-assistant.vercel.app/",
   },
   {
     id: "sistem-informasi-desa-durian-runtuh",
@@ -115,7 +115,7 @@ export const projects: ProjectItem[] = [
       "Public information and announcement portal",
       "Database integration for structured administrative records",
     ],
-    projectUrl: "",
+    projectUrl: "https://sidddr.infinityfree.io/auth/login.php",
   },
   {
     id: "narvion-brand-business",
@@ -133,7 +133,7 @@ export const projects: ProjectItem[] = [
       "Brand identity concept, color system, and typography exploration",
       "High-fidelity visual assets, presentation deck, and UI mockups",
     ],
-    projectUrl: "",
+    projectUrl: "https://narvion-digital-technology.vercel.app/",
   },
   {
     id: "narvion-brand-business",
@@ -151,7 +151,7 @@ export const projects: ProjectItem[] = [
       "Brand identity concept, color system, and typography exploration",
       "High-fidelity visual assets, presentation deck, and UI mockups",
     ],
-    projectUrl: "",
+    projectUrl: "https://stora-app.vercel.app/login",
   },
 ];
 
