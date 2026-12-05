@@ -90,7 +90,7 @@ export const projects: ProjectItem[] = [
     overview:
       "A financial assistant application concept focusing on intuitive financial tracking, resource planning, and user-friendly dashboard visualization.",
     myRole: "Frontend Developer & UI Designer",
-    thumbnail: "/images/projects/fira.jpg",
+    thumbnail: "/images/projects/fira.png",
     tools: ["Frontend Development", "UI/UX", "Figma"],
     features: [
       "Interactive financial overview dashboard",
@@ -108,7 +108,7 @@ export const projects: ProjectItem[] = [
     overview:
       "A web-based village information system designed to centralize village data, public information, and administrative service workflows.",
     myRole: "Backend & System Developer",
-    thumbnail: "/images/projects/durian-runtuh.jpg",
+    thumbnail: "/images/projects/SIDDDR.png",
     tools: ["HTML/CSS", "JavaScript", "PHP / Backend", "MySQL"],
     features: [
       "Village resident data management module",
@@ -126,7 +126,25 @@ export const projects: ProjectItem[] = [
     overview:
       "A cohesive branding, visual identity, and business concept exploration combining modern digital aesthetics with structured value proposition planning.",
     myRole: "Brand Designer & Business Planner",
-    thumbnail: "/images/projects/narvion.jpg",
+    thumbnail: "/images/projects/Narvion.png",
+    tools: ["Figma", "Canva", "Brand Strategy", "Business Planning"],
+    features: [
+      "Market positioning, target audience, and business model structuring",
+      "Brand identity concept, color system, and typography exploration",
+      "High-fidelity visual assets, presentation deck, and UI mockups",
+    ],
+    projectUrl: "",
+  },
+  {
+    id: "narvion-brand-business",
+    title: "NARVION – Brand Identity, Visual & Business Concept",
+    category: "Branding, Visual Identity & Business Planning",
+    shortDescription:
+      "Comprehensive brand identity, visual design system, and business planning concept for a digital technology initiative.",
+    overview:
+      "A cohesive branding, visual identity, and business concept exploration combining modern digital aesthetics with structured value proposition planning.",
+    myRole: "Brand Designer & Business Planner",
+    thumbnail: "/images/projects/stora.png",
     tools: ["Figma", "Canva", "Brand Strategy", "Business Planning"],
     features: [
       "Market positioning, target audience, and business model structuring",
