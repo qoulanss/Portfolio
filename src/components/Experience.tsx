@@ -171,10 +171,10 @@ export default function Experience() {
                     </div>
                   )}
 
-                  {/* Visual Documentation Gallery (Links to Instagram or Lightbox) */}
+                {/* Visual Documentation Gallery (Links to Instagram or Lightbox) */}
                   {exp.visualDocs && exp.visualDocs.length > 0 && (
-                    <div className="mt-6 pt-5 border-t border-slate-200/70">
-                      <h4 className="text-xs font-bold uppercase tracking-wider text-navy-deep flex items-center gap-1.5 mb-3">
+                    <div className="mt-6 pt-5 border-t border-slate-800">
+                      <h4 className="text-xs font-bold uppercase tracking-wider text-sky-400 flex items-center gap-1.5 mb-3">
                         <Images className="w-3.5 h-3.5 text-brand-primary" />
                         <span>Visual Documentation & Design Works</span>
                       </h4>
@@ -191,7 +191,7 @@ export default function Experience() {
                                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                                 />
                                 {doc.url ? (
-                                  <span className="absolute top-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-950/75 backdrop-blur-sm text-white text-[11px] font-medium">
+                                  <span className="absolute top-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-950/80 backdrop-blur-sm text-white text-[11px] font-medium border border-white/10">
                                     <span>Instagram</span>
                                     <ExternalLink className="w-3 h-3" />
                                   </span>
@@ -204,11 +204,11 @@ export default function Experience() {
                                 )}
                               </div>
                               <div className="p-4">
-                                <h5 className="font-heading text-sm font-bold text-ink-dark group-hover:text-brand-primary transition-colors">
+                                <h5 className="font-heading text-sm font-bold text-white group-hover:text-sky-400 transition-colors">
                                   {doc.title}
                                 </h5>
                                 {doc.caption && (
-                                  <p className="mt-1.5 text-xs text-ink-muted leading-relaxed">
+                                  <p className="mt-1.5 text-xs text-slate-300 leading-relaxed">
                                     {doc.caption}
                                   </p>
                                 )}
@@ -222,7 +222,7 @@ export default function Experience() {
                               href={doc.url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="group block rounded-2xl overflow-hidden bg-white border border-slate-200/90 hover:border-brand-primary/60 shadow-sm hover:shadow-md transition-all duration-200"
+                              className="group block rounded-2xl overflow-hidden bg-[#061026] border border-slate-800 hover:border-sky-400/60 shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer"
                             >
                               {cardContent}
                             </a>
@@ -237,7 +237,7 @@ export default function Experience() {
                                   eventName: exp.organization,
                                 })
                               }
-                              className="group block text-left rounded-2xl overflow-hidden bg-white border border-slate-200/90 hover:border-brand-primary/60 shadow-sm hover:shadow-md transition-all duration-200"
+                              className="group block text-left rounded-2xl overflow-hidden bg-[#061026] border border-slate-800 hover:border-sky-400/60 shadow-sm hover:shadow-md transition-all duration-200"
                             >
                               {cardContent}
                             </button>
