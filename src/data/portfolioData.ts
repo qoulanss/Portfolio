@@ -1,21 +1,22 @@
 export interface ProjectItem {
   id: string;
+  projectNumber: string;
   title: string;
   category: string;
+  role: string;
+  myRole?: string;
+  description: string;
   shortDescription: string;
   overview: string;
-  myRole: string;
-  thumbnail: string;
+  skills: string[];
   tools: string[];
   features: string[];
+  image: string;
+  thumbnail: string;
+  liveUrl?: string;
+  githubUrl?: string;
+  detailUrl?: string;
   projectUrl?: string;
-}
-
-export interface ExperienceVisualDoc {
-  title: string;
-  imageUrl: string;
-  caption?: string;
-  url?: string;
 }
 
 export interface ExperienceProjectItem {
@@ -30,6 +31,7 @@ export interface ExperienceVisualDoc {
   title: string;
   imageUrl: string;
   caption?: string;
+  url?: string;
 }
 
 export interface ExperienceItem {
@@ -56,6 +58,18 @@ export interface CertificationItem {
   isPlaceholder?: boolean;
 }
 
+export interface SkillItem {
+  name: string;
+  description: string;
+  iconName: string;
+}
+
+export interface ToolItem {
+  name: string;
+  category: string;
+  iconName: string;
+}
+
 export const personalInfo = {
   name: "Qoulan Sadida",
   role: "Information Systems Student",
@@ -78,80 +92,187 @@ export const personalInfo = {
 };
 
 // =========================================================
-// 3 PROYEK UTAMA (FIRA, SIDDR, NARVION)
+// KONFIGURASI URL PROYEK (Mudah diedit di satu tempat)
+// =========================================================
+export const PROJECT_LINKS = {
+  FIRA: {
+    liveUrl: "https://fira-financial-assistant.vercel.app/",
+    githubUrl: "",
+    detailUrl: "",
+  },
+  SIDDR: {
+    liveUrl: "https://sidddr.infinityfree.io/auth/login.php",
+    githubUrl: "",
+    detailUrl: "",
+  },
+  STORA: {
+    liveUrl: "https://stora-app.vercel.app/login",
+    githubUrl: "",
+    detailUrl: "",
+  },
+  NARVION: {
+    liveUrl: "https://narvion-digital-technology.vercel.app/",
+    githubUrl: "",
+    detailUrl: "",
+  },
+};
+
+// =========================================================
+// 4 PROYEK UTAMA (FIRA, SIDDR, STORA, NARVION)
 // =========================================================
 export const projects: ProjectItem[] = [
   {
     id: "fira-fintech",
-    title: "FIRA – Financial Intelligence & Resource Assistant",
+    projectNumber: "PROJECT 01",
+    title: "FIRA",
     category: "AI & FinTech Solution",
-    shortDescription:
-      "Smart financial assistant concept and frontend interface designed to support personal financial tracking and insights.",
-    overview:
-      "A financial assistant application concept focusing on intuitive financial tracking, resource planning, and user-friendly dashboard visualization.",
+    role: "Frontend Developer & UI Designer",
     myRole: "Frontend Developer & UI Designer",
-    thumbnail: "/images/projects/fira.png",
-    tools: ["Frontend Development", "UI/UX", "Figma"],
+    description:
+      "Pengembangan antarmuka aplikasi asisten keuangan berbasis AI yang dirancang untuk membantu pengguna memahami kondisi keuangan, mengelola anggaran, serta mengeksplorasi rekomendasi finansial melalui fitur interaktif.",
+    shortDescription:
+      "Pengembangan antarmuka aplikasi asisten keuangan berbasis AI yang dirancang untuk membantu pengguna memahami kondisi keuangan, mengelola anggaran, serta mengeksplorasi rekomendasi finansial melalui fitur interaktif.",
+    overview:
+      "Pengembangan antarmuka aplikasi asisten keuangan berbasis AI yang dirancang untuk membantu pengguna memahami kondisi keuangan, mengelola anggaran, serta mengeksplorasi rekomendasi finansial melalui fitur interaktif.",
+    skills: [
+      "Frontend Development",
+      "UI/UX Design",
+      "Figma",
+      "API Integration",
+      "Data Visualization",
+    ],
+    tools: [
+      "Frontend Development",
+      "UI/UX Design",
+      "Figma",
+      "API Integration",
+      "Data Visualization",
+    ],
     features: [
       "Interactive financial overview dashboard",
       "Expense and budget categorization interface",
       "Responsive layout across desktop and mobile devices",
     ],
-    projectUrl: "https://fira-financial-assistant.vercel.app/",
+    image: "/images/projects/fira.png",
+    thumbnail: "/images/projects/fira.png",
+    liveUrl: PROJECT_LINKS.FIRA.liveUrl,
+    githubUrl: PROJECT_LINKS.FIRA.githubUrl,
+    detailUrl: PROJECT_LINKS.FIRA.detailUrl,
+    projectUrl: PROJECT_LINKS.FIRA.liveUrl,
   },
   {
     id: "sistem-informasi-desa-durian-runtuh",
+    projectNumber: "PROJECT 02",
     title: "Sistem Informasi Desa Durian Runtuh (SIDDR)",
-    category: "Information Systems & Web App",
-    shortDescription:
-      "Village information system web application built to streamline administrative services and public data management.",
-    overview:
-      "A web-based village information system designed to centralize village data, public information, and administrative service workflows.",
+    category: "Information Systems & Web Development",
+    role: "Backend & System Developer",
     myRole: "Backend & System Developer",
-    thumbnail: "/images/projects/SIDDDR.png",
-    tools: ["HTML/CSS", "JavaScript", "PHP / Backend", "MySQL"],
+    description:
+      "Pengembangan sistem informasi desa berbasis web untuk mendukung pengelolaan informasi dan layanan administrasi desa. Berkontribusi dalam pengembangan backend, pengelolaan basis data, serta integrasi fungsi sistem.",
+    shortDescription:
+      "Pengembangan sistem informasi desa berbasis web untuk mendukung pengelolaan informasi dan layanan administrasi desa. Berkontribusi dalam pengembangan backend, pengelolaan basis data, serta integrasi fungsi sistem.",
+    overview:
+      "Pengembangan sistem informasi desa berbasis web untuk mendukung pengelolaan informasi dan layanan administrasi desa. Berkontribusi dalam pengembangan backend, pengelolaan basis data, serta integrasi fungsi sistem.",
+    skills: [
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Backend Development",
+    ],
+    tools: [
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Backend Development",
+    ],
     features: [
       "Village resident data management module",
       "Public information and announcement portal",
       "Database integration for structured administrative records",
     ],
-    projectUrl: "https://sidddr.infinityfree.io/auth/login.php",
+    image: "/images/projects/SIDDDR.png",
+    thumbnail: "/images/projects/SIDDDR.png",
+    liveUrl: PROJECT_LINKS.SIDDR.liveUrl,
+    githubUrl: PROJECT_LINKS.SIDDR.githubUrl,
+    detailUrl: PROJECT_LINKS.SIDDR.detailUrl,
+    projectUrl: PROJECT_LINKS.SIDDR.liveUrl,
   },
   {
-    id: "narvion-brand-business",
-    title: "NARVION – Brand Identity, Visual & Business Concept",
-    category: "Branding, Visual Identity & Business Planning",
+    id: "stora-web-development",
+    projectNumber: "PROJECT 03",
+    title: "Stora",
+    category: "Web Development",
+    role: "Frontend Developer",
+    myRole: "Frontend Developer",
+    description:
+      "Berkontribusi dalam pengembangan sisi frontend Stora, termasuk implementasi antarmuka berdasarkan rancangan visual dan penyusunan tampilan agar pengalaman pengguna lebih terstruktur.",
     shortDescription:
-      "Comprehensive brand identity, visual design system, and business planning concept for a digital technology initiative.",
+      "Berkontribusi dalam pengembangan sisi frontend Stora, termasuk implementasi antarmuka berdasarkan rancangan visual dan penyusunan tampilan agar pengalaman pengguna lebih terstruktur.",
     overview:
-      "A cohesive branding, visual identity, and business concept exploration combining modern digital aesthetics with structured value proposition planning.",
-    myRole: "Brand Designer & Business Planner",
-    thumbnail: "/images/projects/Narvion.png",
-    tools: ["Figma", "Canva", "Brand Strategy", "Business Planning"],
-    features: [
-      "Market positioning, target audience, and business model structuring",
-      "Brand identity concept, color system, and typography exploration",
-      "High-fidelity visual assets, presentation deck, and UI mockups",
+      "Berkontribusi dalam pengembangan sisi frontend Stora, termasuk implementasi antarmuka berdasarkan rancangan visual dan penyusunan tampilan agar pengalaman pengguna lebih terstruktur.",
+    skills: [
+      "Frontend Development",
+      "UI Implementation",
+      "Responsive Design",
     ],
-    projectUrl: "https://narvion-digital-technology.vercel.app/",
-  },
-  {
-    id: "narvion-brand-business",
-    title: "NARVION – Brand Identity, Visual & Business Concept",
-    category: "Branding, Visual Identity & Business Planning",
-    shortDescription:
-      "Comprehensive brand identity, visual design system, and business planning concept for a digital technology initiative.",
-    overview:
-      "A cohesive branding, visual identity, and business concept exploration combining modern digital aesthetics with structured value proposition planning.",
-    myRole: "Brand Designer & Business Planner",
+    tools: [
+      "Frontend Development",
+      "UI Implementation",
+      "Responsive Design",
+    ],
+    features: [
+      "Structured frontend interface implementation based on visual design",
+      "Responsive page layout across screen sizes",
+    ],
+    image: "/images/projects/stora.png",
     thumbnail: "/images/projects/stora.png",
-    tools: ["Figma", "Canva", "Brand Strategy", "Business Planning"],
-    features: [
-      "Market positioning, target audience, and business model structuring",
-      "Brand identity concept, color system, and typography exploration",
-      "High-fidelity visual assets, presentation deck, and UI mockups",
+    liveUrl: PROJECT_LINKS.STORA.liveUrl,
+    githubUrl: PROJECT_LINKS.STORA.githubUrl,
+    detailUrl: PROJECT_LINKS.STORA.detailUrl,
+    projectUrl: PROJECT_LINKS.STORA.liveUrl,
+  },
+  {
+    id: "narvion-brand-business",
+    projectNumber: "PROJECT 04",
+    title: "NARVION — Digital Technology",
+    category: "Branding, Visual Identity & Business Planning",
+    role: "Brand Designer & Business Planner",
+    myRole: "Brand Designer & Business Planner",
+    description:
+      "Perancangan identitas brand untuk inisiatif perusahaan teknologi digital, mencakup pengembangan konsep bisnis, identitas visual, pemilihan warna, tipografi, serta perencanaan layanan teknologi.",
+    shortDescription:
+      "Perancangan identitas brand untuk inisiatif perusahaan teknologi digital, mencakup pengembangan konsep bisnis, identitas visual, pemilihan warna, tipografi, serta perencanaan layanan teknologi.",
+    overview:
+      "Perancangan identitas brand untuk inisiatif perusahaan teknologi digital, mencakup pengembangan konsep bisnis, identitas visual, pemilihan warna, tipografi, serta perencanaan layanan teknologi.",
+    skills: [
+      "Figma",
+      "Canva",
+      "Brand Identity",
+      "Visual Design",
+      "Business Planning",
     ],
-    projectUrl: "https://stora-app.vercel.app/login",
+    tools: [
+      "Figma",
+      "Canva",
+      "Brand Identity",
+      "Visual Design",
+      "Business Planning",
+    ],
+    features: [
+      "Brand identity concept, color system, and typography exploration",
+      "Digital technology service planning and business structuring",
+      "High-fidelity visual presentation and UI mockups",
+    ],
+    image: "/images/projects/Narvion.png",
+    thumbnail: "/images/projects/Narvion.png",
+    liveUrl: PROJECT_LINKS.NARVION.liveUrl,
+    githubUrl: PROJECT_LINKS.NARVION.githubUrl,
+    detailUrl: PROJECT_LINKS.NARVION.detailUrl,
+    projectUrl: PROJECT_LINKS.NARVION.liveUrl,
   },
 ];
 
@@ -279,34 +400,38 @@ export const experiences: ExperienceItem[] = [
     ],
     projectsInRole: [
       {
-        title: "E-Zine Edition 1 — Melihat Dunia dengan Lensa: Antara Prestasi, Teknologi, dan Imaji",
+        title:
+          "E-Zine Edition 1 — Melihat Dunia dengan Lensa: Antara Prestasi, Teknologi, dan Imaji",
         description:
           "This e-zine explores various perspectives on the world through achievements, technological developments, and visual creativity. It presents interesting insights and information in an engaging way, highlighting how technology, innovation, and imagination shape our modern lives.",
         roleOrOutput: "Digital E-Zine",
-        url: "https://online.anyflip.com/sstkp/poij/mobile/index.html", // Ganti dengan link E-Zine 1 Anda
+        url: "https://online.anyflip.com/sstkp/poij/mobile/index.html",
         linkLabel: "Read E-Zine 1",
       },
       {
-        title: "E-Zine Edition 2 — Melihat Kota dan Kreativitas: Inovasi, Kolaborasi, dan Ekspresi Visual",
+        title:
+          "E-Zine Edition 2 — Melihat Kota dan Kreativitas: Inovasi, Kolaborasi, dan Ekspresi Visual",
         description:
           "This e-magazine explores the concept of Smart City, highlighting the collaboration between technology and nature in creating sustainable urban environments. It also features DKV ScreenShot's creative activities, programs, and organizational insights, as well as the INTERFACE 2025 event, which emphasizes solidarity, collaboration, and positive experiences for new Computer Science students.",
         roleOrOutput: "Digital E-Zine",
-        url: "https://online.anyflip.com/sstkp/bsmx/mobile/index.html", // Ganti dengan link E-Zine 2 Anda
+        url: "https://online.anyflip.com/sstkp/bsmx/mobile/index.html",
         linkLabel: "Read E-Zine 2",
       },
       {
-        title: "E-Zine Edition 3 — Mengenal Teknologi, Kreativitas, dan Dunia Jurnalistik",
+        title:
+          "E-Zine Edition 3 — Mengenal Teknologi, Kreativitas, dan Dunia Jurnalistik",
         description:
           "This e-magazine features informative discussions about Coretax, introduces I-Secret, and explores the activities and roles of the Journalism Division. Through a combination of educational content, organizational insights, and visual storytelling, it provides readers with new knowledge and perspectives on technology, creativity, and journalism.",
         roleOrOutput: "Digital E-Zine",
-        url: "https://online.anyflip.com/sstkp/eqyi/mobile/index.html", // Ganti dengan link E-Zine 3 Anda
+        url: "https://online.anyflip.com/sstkp/eqyi/mobile/index.html",
         linkLabel: "Read E-Zine 3",
       },
     ],
     highlights: "Published engaging journalistic pieces and student-focused articles.",
     visualDocs: [],
     certificateTitle: "Certificate of Participation",
-    certificateUrl: "https://drive.google.com/file/d/1ROdoIs-cY13WFvb8XmBnHLfddFGoX2gC/view?usp=sharing",
+    certificateUrl:
+      "https://drive.google.com/file/d/1ROdoIs-cY13WFvb8XmBnHLfddFGoX2gC/view?usp=sharing",
   },
 ];
 
@@ -317,21 +442,11 @@ export const certifications: CertificationItem[] = [
     issuer: "Oracle",
     issuedDate: "2025",
     validUntil: "2027",
-    certificateUrl: "https://drive.google.com/file/d/1qF4R_2kY3ny0504O-i55O6SP9ve1cpjL/view?usp=sharing",
+    certificateUrl:
+      "https://drive.google.com/file/d/1qF4R_2kY3ny0504O-i55O6SP9ve1cpjL/view?usp=sharing",
     isPlaceholder: false,
   },
 ];
-export interface SkillItem {
-  name: string;
-  description: string;
-  iconName: string;
-}
-
-export interface ToolItem {
-  name: string;
-  category: string;
-  iconName: string;
-}
 
 // =========================================================
 // SKILLS & TOOLS
