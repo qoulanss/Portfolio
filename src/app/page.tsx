@@ -1027,7 +1027,7 @@ export default function Home() {
                 </div>
               )}
 
-            {/* Visual Documentation Section */}
+          {/* Visual Documentation Section */}
             {selectedExperience.visualDocs &&
               selectedExperience.visualDocs.length > 0 && (
                 <div className="mt-6 pt-5 border-t border-blue-400/20">
@@ -1036,35 +1036,59 @@ export default function Home() {
                     <span>Visual Documentation &amp; Design Works</span>
                   </p>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    {selectedExperience.visualDocs.map((doc, idx) => (
-                      <div
-                        key={idx}
-                        className="rounded-2xl overflow-hidden bg-[#050E24] border border-blue-400/30"
-                      >
-                        <div className="relative h-44 w-full bg-[#040B1C] flex items-center justify-center">
-                          <img
-                            src={doc.imageUrl}
-                            alt={doc.title}
-                            onError={(e) => {
-                              (
-                                e.currentTarget as HTMLImageElement
-                              ).style.display = "none";
-                            }}
-                            className="w-full h-full object-cover"
-                          />
-                        </div>
-                        <div className="p-3.5">
-                          <p className="text-xs font-bold text-white">
-                            {doc.title}
-                          </p>
-                          {doc.caption && (
-                            <p className="mt-1 text-[11px] text-blue-200/80 leading-relaxed">
-                              {doc.caption}
+                    {selectedExperience.visualDocs.map((doc, idx) => {
+                      const cardInner = (
+                        <>
+                          <div className="relative h-44 w-full bg-[#040B1C] flex items-center justify-center overflow-hidden">
+                            <img
+                              src={doc.imageUrl}
+                              alt={doc.title}
+                              onError={(e) => {
+                                (
+                                  e.currentTarget as HTMLImageElement
+                                ).style.display = "none";
+                              }}
+                              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                            />
+                            {doc.url && (
+                              <span className="absolute top-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#040B1C]/80 backdrop-blur-sm text-blue-200 text-[11px] font-medium border border-blue-400/30">
+                                <span>Instagram</span>
+                                <ExternalLink className="w-3 h-3" />
+                              </span>
+                            )}
+                          </div>
+                          <div className="p-3.5">
+                            <p className="text-xs font-bold text-white group-hover:text-blue-300 transition-colors">
+                              {doc.title}
                             </p>
-                          )}
+                            {doc.caption && (
+                              <p className="mt-1 text-[11px] text-blue-200/80 leading-relaxed">
+                                {doc.caption}
+                              </p>
+                            )}
+                          </div>
+                        </>
+                      );
+
+                      return doc.url ? (
+                        <a
+                          key={idx}
+                          href={doc.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group block rounded-2xl overflow-hidden bg-[#050E24] border border-blue-400/30 hover:border-blue-400/70 transition-all duration-200 cursor-pointer"
+                        >
+                          {cardInner}
+                        </a>
+                      ) : (
+                        <div
+                          key={idx}
+                          className="rounded-2xl overflow-hidden bg-[#050E24] border border-blue-400/30"
+                        >
+                          {cardInner}
                         </div>
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 </div>
               )}
