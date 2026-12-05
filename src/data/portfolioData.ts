@@ -184,9 +184,24 @@ export const experiences: ExperienceItem[] = [
     highlights: "Delivered visual design and publication materials for September MIPA.",
     visualDocs: [
       {
-        title: "September MIPA Visual Publication",
-        imageUrl: "/images/experience/september-mipa-1.jpg",
-        caption: "Desain publikasi dan identitas visual kegiatan September MIPA.",
+        title: "Main Event Poster — September MIPA",
+        imageUrl: "https://placehold.co/800x1000/0f172a/38bdf8?text=September+MIPA+Poster",
+        caption: "Desain poster utama publikasi rangkaian acara September MIPA.",
+      },
+      {
+        title: "Instagram Feed & Carousel Series",
+        imageUrl: "https://placehold.co/800x800/1e293b/60a5fa?text=IG+Feed+Series",
+        caption: "Desain konten feeds dan pengumuman resmi di media sosial.",
+      },
+      {
+        title: "Stage Backdrop & Digital Banner",
+        imageUrl: "https://placehold.co/1200x800/0f172a/93c5fd?text=Event+Backdrop",
+        caption: "Identitas visual backdrop panggung dan materi dekorasi acara.",
+      },
+      {
+        title: "Event Documentation & Recap",
+        imageUrl: "https://placehold.co/1200x800/1e293b/bae6fd?text=Event+Recap",
+        caption: "Kurasi dokumentasi visual selama kegiatan berlangsung.",
       },
     ],
     certificateTitle: "Certificate of Committee — September MIPA",
@@ -213,13 +228,23 @@ export const experiences: ExperienceItem[] = [
     highlights: "Produced event visual designs and promotional assets for Bitcamp.",
     visualDocs: [
       {
-        title: "Bitcamp Visual Design",
-        imageUrl: "/images/experience/bitcamp-1.jpg",
-        caption: "Dokumentasi visual dan materi desain publikasi Bitcamp.",
+        title: "Bitcamp Key Visual & Promotional Poster",
+        imageUrl: "https://placehold.co/800x1000/0f172a/38bdf8?text=Bitcamp+Poster",
+        caption: "Poster promosi pendaftaran peserta Bitcamp bertema teknologi.",
+      },
+      {
+        title: "Social Media Countdown & Teaser",
+        imageUrl: "https://placehold.co/800x800/1e293b/60a5fa?text=Social+Media+Kit",
+        caption: "Materi publikasi countdown dan informasi acara di Instagram.",
+      },
+      {
+        title: "Participant Guide & Digital Banner",
+        imageUrl: "https://placehold.co/1200x800/0f172a/93c5fd?text=Digital+Banner",
+        caption: "Desain banner informasi teknis dan panduan peserta.",
       },
     ],
     certificateTitle: "Certificate of Committee — Bitcamp",
-    certificateUrl: "https://drive.google.com/file/d/1UTH_zlVIDXdtEUOy8SwWWfFGBWQAzxX4/view?usp=sharing",
+    certificateUrl: "",
   },
   {
     id: "exp-4",
