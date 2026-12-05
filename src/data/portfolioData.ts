@@ -174,40 +174,7 @@ export const experiences: ExperienceItem[] = [
       "Designed visual publication assets, event posters, feeds, and digital media content for September MIPA.",
       "Documented event activities and maintained cohesive visual branding across publication channels.",
     ],
-    projectsInRole: [
-      {
-        title: "Awarding Ceremony Publication — September MIPA",
-        description:
-          "Designed the event publication to announce and celebrate the winners of September MIPA through its awarding ceremony.",
-        roleOrOutput: "Publication & Reels",
-        url: "https://www.instagram.com/reel/DRJ3KgCiew4/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-        linkLabel: "View on Instagram",
-      },
-      {
-        title: "Organizational Structure — September MIPA",
-        description:
-          "Designed an organizational structure visual presenting the committee members and their respective roles.",
-        roleOrOutput: "Graphic Design & Feed",
-        url: "https://www.instagram.com/p/DS1cxx4CSmc/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-        linkLabel: "View on Instagram",
-      },
-      {
-        title: "Guest Star Announcement Poster",
-        description:
-          "Created the main promotional poster introducing the guest star featured in September MIPA.",
-        roleOrOutput: "Promotional Poster",
-        url: "https://www.instagram.com/p/DQ8nNZJCTNV/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-        linkLabel: "View on Instagram",
-      },
-      {
-        title: "September MIPA After Movie",
-        description:
-          "Presented the event highlights and memorable moments through an after-movie video recap.",
-        roleOrOutput: "Documentation & Video Recap",
-        url: "https://www.instagram.com/reel/Damk2N6JU36/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-        linkLabel: "View on Instagram",
-      },
-    ],
+    projectsInRole: [],
     highlights: "Delivered visual design and publication materials for September MIPA.",
     visualDocs: [
       {
