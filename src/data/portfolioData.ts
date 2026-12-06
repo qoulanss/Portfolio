@@ -85,7 +85,7 @@ export const personalInfo = {
   aboutDescription:
     "An Information Systems student at Universitas Negeri Semarang with strong interest in software development, data analytics, system analysis, and digital product design. Continuously learning and building meaningful projects through creativity, analytical thinking, and collaboration.",
   email: "qoulanssadida@gmail.com",
-  linkedin: "linkedin.com/in/qoulan-sadida-a43b92321",
+  linkedin: "https://www.linkedin.com/in/qoulan-sadida-a43b92321/",
   github: "https://github.com/qoulanss",
   cvPath: "/cv-qoulan-sadida.pdf",
   details: [
@@ -436,9 +436,9 @@ export const experiences: ExperienceItem[] = [
   {
     id: "exp-1",
     type: "Organization",
-    role: "Treasurer & Financial Management",
-    organization: "Student Organization — Universitas Negeri Semarang",
-    period: "2024 – Present",
+    role: "Treasurer",
+    organization: "Screenshot Ilkom UNNES — Universitas Negeri Semarang",
+    period: "March 2026 – December 2026",
     responsibilities: [
       "Managed organizational budgeting, cash flow records, and financial reporting.",
       "Coordinated fund allocation across divisions to ensure transparent accountability.",
@@ -505,9 +505,9 @@ export const experiences: ExperienceItem[] = [
   {
     id: "exp-3",
     type: "Committee & Design",
-    role: "Design & Creative Team",
+    role: "Publication, Decoration & Documentation (PDD)",
     organization: "Bitcamp — Universitas Negeri Semarang",
-    period: "2024",
+    period: "April 2025 - May 2025",
     responsibilities: [
       "Created promotional visual materials, social media graphics, and event branding assets for Bitcamp.",
       "Collaborated with the committee team to align visual communication with event themes.",
@@ -539,7 +539,7 @@ export const experiences: ExperienceItem[] = [
       },
     ],
     certificateTitle: "Certificate of Committee — Bitcamp",
-    certificateUrl: "",
+    certificateUrl: "https://drive.google.com/file/d/1UTH_zlVIDXdtEUOy8SwWWfFGBWQAzxX4/view?usp=sharing",
   },
   {
     id: "exp-4",
