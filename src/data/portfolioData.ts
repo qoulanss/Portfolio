@@ -84,9 +84,9 @@ export const personalInfo = {
   tagline: "Exploring Data, Systems & Digital Innovation",
   aboutDescription:
     "An Information Systems student at Universitas Negeri Semarang with strong interest in software development, data analytics, system analysis, and digital product design. Continuously learning and building meaningful projects through creativity, analytical thinking, and collaboration.",
-  email: "qoulansadida@gmail.com",
-  linkedin: "https://linkedin.com/in/qoulansadida",
-  github: "https://github.com/qoulansadida",
+  email: "qoulanssadida@gmail.com",
+  linkedin: "linkedin.com/in/qoulan-sadida-a43b92321",
+  github: "https://github.com/qoulanss",
   cvPath: "/cv-qoulan-sadida.pdf",
   details: [
     { label: "University", value: "Universitas Negeri Semarang" },
@@ -105,7 +105,7 @@ export const personalInfo = {
 export const PROJECT_LINKS = {
   FIRA: {
     liveUrl: "https://fira-financial-assistant.vercel.app/",
-    githubUrl: "",
+    githubUrl: "https://github.com/Dhifansa/Fira-AI",
     detailUrl: "",
   },
   SIDDR: {
