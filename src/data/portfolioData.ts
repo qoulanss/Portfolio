@@ -78,26 +78,44 @@ export interface ToolItem {
   iconName: string;
 }
 
+
 export const personalInfo = {
   name: "Qoulan Sadida",
-  role: "Information Systems Student",
-  tagline: "Exploring Data, Systems & Digital Innovation",
+  role: "Information Systems Student | Aspiring System Analyst",
+
+  tagline: "Turning Ideas Into Meaningful Digital Solutions.",
+
   aboutDescription:
-    "An Information Systems student at Universitas Negeri Semarang with strong interest in software development, data analytics, system analysis, and digital product design. Continuously learning and building meaningful projects through creativity, analytical thinking, and collaboration.",
+    "I am an Information Systems student at Universitas Negeri Semarang with an interest in system analysis, data analytics, and technology-driven solutions. Through academic projects, organizational experiences, and collaborative initiatives, I continue developing my analytical, technical, and problem-solving skills. I enjoy exploring how technology can address real-world challenges and create meaningful digital solutions.",
+
   email: "qoulansadida@gmail.com",
+
   linkedin: "https://linkedin.com/in/qoulansadida",
+
   github: "https://github.com/qoulansadida",
+
   cvPath: "/cv-qoulan-sadida.pdf",
+
   details: [
-    { label: "University", value: "Universitas Negeri Semarang" },
-    { label: "Major", value: "Information Systems" },
+    {
+      label: "University",
+      value: "Universitas Negeri Semarang",
+    },
+    {
+      label: "Major",
+      value: "Information Systems",
+    },
     {
       label: "Areas of Interest",
-      value: "Web Development, Data Analytics, System Analysis & UI/UX",
+      value: "System Analysis, Data Analytics & IT Project Management",
     },
-    { label: "Location", value: "Central Java, Indonesia" },
+    {
+      label: "Location",
+      value: "Central Java, Indonesia",
+    },
   ],
 };
+
 
 // =========================================================
 // KONFIGURASI URL PROYEK (Mudah diedit di satu tempat)
