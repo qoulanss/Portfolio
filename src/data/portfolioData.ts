@@ -51,6 +51,7 @@ export interface ExperienceItem {
   responsibilities: string[];
   projectsInRole?: ExperienceProjectItem[];
   highlights: string;
+  bgImage?: string;
   visualDocs?: ExperienceVisualDoc[];
   certificateTitle?: string;
   certificateUrl?: string;
@@ -78,24 +79,34 @@ export interface ToolItem {
   iconName: string;
 }
 
+
 export const personalInfo = {
   name: "Qoulan Sadida",
   role: "Information Systems Student",
-  tagline: "Exploring Data, Systems & Digital Innovation",
+  tagline: "Turning Ideas Into Meaningful Digital Solutions.",
   aboutDescription:
-    "An Information Systems student at Universitas Negeri Semarang with strong interest in software development, data analytics, system analysis, and digital product design. Continuously learning and building meaningful projects through creativity, analytical thinking, and collaboration.",
-  email: "qoulanssadida@gmail.com",
+    "I am an Information Systems student at Universitas Negeri Semarang with a strong interest in system analysis, data analytics, and IT project management. Throughout my academic journey, I have explored various aspects of information technology, from analyzing business processes and designing information systems to developing web applications and working with databases I enjoy combining analytical thinking, technical skills, and creativity to understand problems and develop practical digital solutions. I am continuously learning and seeking opportunities to grow through academic projects, organizational experiences, and collaborative work",
+  email: "qoulansadida@gmail.com",
   linkedin: "https://www.linkedin.com/in/qoulan-sadida-a43b92321/",
   github: "https://github.com/qoulanss",
   cvPath: "/cv-qoulan-sadida.pdf",
   details: [
-    { label: "University", value: "Universitas Negeri Semarang" },
-    { label: "Major", value: "Information Systems" },
+    {
+      label: "University",
+      value: "Universitas Negeri Semarang",
+    },
+    {
+      label: "Major",
+      value: "Information Systems",
+    },
     {
       label: "Areas of Interest",
-      value: "Web Development, Data Analytics, System Analysis & UI/UX",
+      value: "System Analysis, Data Analytics & IT Project Management",
     },
-    { label: "Location", value: "Central Java, Indonesia" },
+    {
+      label: "Location",
+      value: "Central Java, Indonesia",
+    },
   ],
 };
 
@@ -125,8 +136,9 @@ export const PROJECT_LINKS = {
   },
 };
 
+
 // =========================================================
-// 4 PROYEK UTAMA (FIRA, SIDDR, STORA, NARVION)
+// 4 FEATURED PROJECTS
 // =========================================================
 
 export const projects: ProjectItem[] = [
@@ -142,42 +154,43 @@ export const projects: ProjectItem[] = [
     myRole: "Frontend Developer & UI/UX Designer",
 
     description:
-      "An AI-powered personal finance application designed to help users understand their financial conditions, manage budgets, and explore financial recommendations through interactive features and visual insights.",
+      "An AI-powered personal finance application that helps users monitor their financial activities, manage budgets, and make informed financial decisions through interactive dashboards and personalized financial insights.",
 
     shortDescription:
-      "Designing and developing the frontend experience of an AI-powered financial assistant, focusing on intuitive interfaces, financial dashboards, and interactive budgeting features.",
+      "Designed and developed the frontend of an AI-powered financial assistant, focusing on intuitive interfaces, interactive dashboards, and user-friendly financial management features.",
 
     overview:
-      "FIRA (Financial Intelligence & Recommendation Assistant) is an AI-powered personal finance application designed to support smarter financial management. The platform brings together financial monitoring, budgeting, intelligent recommendations, and financial planning through an integrated digital experience.",
+      "FIRA (Financial Intelligence & Recommendation Assistant) is a digital financial management platform designed to help users better understand and manage their personal finances. It brings together financial monitoring, budgeting, financial recommendations, and planning tools in an integrated application.",
 
     contributions: [
       "Designed user interfaces and user flows to create an intuitive financial management experience.",
-      "Developed responsive frontend components and interactive application layouts.",
-      "Implemented financial dashboard interfaces and data visualization elements.",
-      "Integrated frontend components with backend API services.",
+      "Translated UI/UX designs into functional and responsive frontend components.",
+      "Developed financial dashboard interfaces to present financial information clearly.",
+      "Implemented interactive layouts for budgeting and financial planning features.",
+      "Contributed to frontend and backend API integration.",
     ],
 
     responsibilities: [
-      "Designed UI/UX layouts and prototypes using Figma.",
-      "Translated design concepts into functional frontend interfaces.",
-      "Developed responsive components for desktop and mobile experiences.",
-      "Implemented dashboard layouts and financial data visualizations.",
-      "Supported API integration and frontend-backend communication.",
+      "Created interface designs and prototypes using Figma.",
+      "Developed reusable frontend components and page layouts.",
+      "Implemented responsive interfaces for different screen sizes.",
+      "Structured dashboard layouts and financial data visualizations.",
+      "Integrated frontend components with available backend API services.",
     ],
 
     challenges:
-      "Presenting financial information and multiple AI-powered features within a clear and accessible interface. This was approached through structured dashboard layouts, visual hierarchy, and user-centered interface design.",
+      "Designing an intuitive interface for an application with multiple financial features and different types of financial information. This required careful consideration of information hierarchy, interface consistency, and user experience.",
 
     outcomes:
-      "Contributed to the development of an interactive financial assistant interface that brings together financial dashboards, budgeting, and financial planning features in one platform.",
+      "Contributed to an integrated financial assistant interface that brings together financial monitoring, budgeting, and planning features in a more accessible digital experience.",
 
     skills: [
       "Frontend Development",
       "UI/UX Design",
       "Responsive Web Design",
       "API Integration",
-      "Data Visualization",
       "Dashboard Development",
+      "Data Visualization",
     ],
 
     tools: [
@@ -211,48 +224,49 @@ export const projects: ProjectItem[] = [
     id: "sistem-informasi-desa-durian-runtuh",
     projectNumber: "PROJECT 02",
     title: "Sistem Informasi Desa Durian Runtuh (SIDDR)",
-    category: "Information Systems & Full-Stack Web Development",
+    category: "Information Systems & Web Development",
     role: "Frontend & Backend Developer",
     myRole: "Frontend Developer, Backend Developer & Database Management",
 
     description:
-      "A web-based village information system developed to support digital information management and administrative services. The project involves frontend development, backend implementation, database management, and system integration.",
+      "A web-based village information system designed to support the management of village information and administrative data through an integrated digital platform.",
 
     shortDescription:
-      "Developing a web-based village information system through frontend implementation, backend functionality, and structured database management.",
+      "Developing a village information system by implementing frontend interfaces, backend functionality, and structured database management to support digital information administration.",
 
     overview:
-      "Sistem Informasi Desa Durian Runtuh (SIDDR) is a web-based information system designed to support village information management and administrative activities. The system integrates user interfaces, application logic, and database operations to organize village-related information within a centralized platform.",
+      "Sistem Informasi Desa Durian Runtuh (SIDDR) is a web-based information system developed to support village information management and administrative activities. The project focuses on integrating application interfaces, backend processes, and relational database management into a centralized information system.",
 
     contributions: [
-      "Contributed to both frontend and backend development of the village information system.",
-      "Developed user interfaces for information access and administrative functionality.",
-      "Implemented server-side functionality and application logic.",
-      "Managed database structures and integrated data operations with application features.",
+      "Contributed to the design and development of the village information system.",
+      "Developed frontend interfaces to support information access and administrative activities.",
+      "Implemented backend functionality to process application data.",
+      "Designed and managed relational database structures using MySQL.",
+      "Integrated application components with database operations.",
     ],
 
     responsibilities: [
       "Developed website interfaces using HTML, CSS, and JavaScript.",
-      "Implemented backend functionality using PHP.",
-      "Managed relational databases using MySQL.",
-      "Integrated frontend components with backend processes.",
-      "Supported structured data storage, retrieval, and management.",
-      "Maintained application functionality and system integration.",
+      "Implemented server-side functionality using PHP.",
+      "Designed and managed database structures using MySQL.",
+      "Connected frontend interfaces with backend application processes.",
+      "Implemented data storage, retrieval, and management functionality.",
+      "Tested and refined application components to support system functionality.",
     ],
 
     challenges:
-      "Ensuring effective communication between frontend interfaces, backend processes, and database operations. This was addressed through structured application logic, database integration, and systematic development of system components.",
+      "Integrating frontend interfaces, backend processes, and database operations into a consistent information system. This required structured application development, database organization, and coordination between system components.",
 
     outcomes:
-      "Contributed to an integrated village information system that connects frontend interfaces, backend functionality, and database management to support digital information and administrative services.",
+      "Contributed to a functional web-based village information system that integrates user interfaces, application logic, and database management to support digital village information administration.",
 
     skills: [
+      "System Development",
       "Frontend Development",
       "Backend Development",
-      "Full-Stack Web Development",
+      "Database Design",
       "Database Management",
-      "Database Integration",
-      "System Development",
+      "Full-Stack Web Development",
     ],
 
     tools: [
@@ -282,76 +296,80 @@ export const projects: ProjectItem[] = [
   // =========================================================
   // PROJECT 03 — STORA
   // =========================================================
-  {
-    id: "stora-web-development",
-    projectNumber: "PROJECT 03",
-    title: "Stora",
-    category: "Web Development & UI/UX Design",
-    role: "Frontend Developer & UI/UX Designer",
-    myRole: "Frontend Developer & UI/UX Designer",
 
-    description:
-      "A web application project focused on creating a structured and user-friendly digital experience through UI/UX design and frontend development.",
+{
+  id: "stora-web-development",
+  projectNumber: "PROJECT 03",
+  title: "Stora — Storage & Moving Service Platform",
+  category: "Information Systems & Web Development",
+  role: "Frontend Developer",
+  myRole: "Frontend Developer",
 
-    shortDescription:
-      "Designing user interfaces and developing responsive frontend components to create a consistent, accessible, and user-friendly web experience.",
+  description:
+    "A web-based storage and moving service platform designed to help students and urban workers conveniently store and manage their belongings when relocating or temporarily leaving their accommodations.",
 
-    overview:
-      "Stora is a web application project that combines interface design and frontend implementation. The development process focuses on translating visual concepts into functional web pages while maintaining consistency, responsiveness, and usability throughout the application.",
+  shortDescription:
+    "Developing a web-based storage and moving service platform that simplifies item storage, service booking, and delivery management through an accessible digital experience.",
 
-    contributions: [
-      "Contributed to UI/UX design and frontend development.",
-      "Translated interface concepts into functional web components.",
-      "Developed structured layouts and responsive page elements.",
-      "Maintained visual consistency across the application's interface.",
-    ],
+  overview:
+    "Stora is a web-based platform that provides temporary storage and moving assistance for students and workers, particularly those living in rented rooms or boarding houses. The platform allows customers to book storage or moving services, schedule item pickups, estimate service costs, make payments, and track their orders. It also provides administrative features to manage customer orders, storage partners, and service operations.",
 
-    responsibilities: [
-      "Designed user interfaces and page layouts.",
-      "Developed frontend components based on design requirements.",
-      "Translated visual concepts into functional web interfaces.",
-      "Implemented responsive layouts for different screen sizes.",
-      "Maintained consistent styling and interface elements.",
-      "Refined page structure and user interaction patterns.",
-    ],
+  contributions: [
+    "Contributed to the frontend development of the Stora web application.",
+    "Translated system requirements and interface designs into functional web pages.",
+    "Developed user interfaces for customer-facing application features.",
+    "Implemented structured page layouts and interactive interface components.",
+    "Supported the development of a consistent and user-friendly application experience.",
+  ],
 
-    challenges:
-      "Maintaining consistency between visual design concepts and frontend implementation. This was approached through structured component development, consistent styling, and responsive layout implementation.",
+  responsibilities: [
+    "Developed frontend interfaces based on system requirements.",
+    "Implemented page layouts and reusable interface components.",
+    "Translated UI designs into functional web interfaces.",
+    "Developed responsive layouts for different screen sizes.",
+    "Refined interface elements to improve usability and visual consistency.",
+    "Collaborated with team members during application development.",
+  ],
 
-    outcomes:
-      "Contributed to a structured and responsive web application interface by combining UI/UX design principles with frontend development.",
+  challenges:
+    "Developing an interface that accommodates different user roles and service workflows, including storage bookings, moving requests, and order tracking. This required organizing information clearly and ensuring that application features were accessible and easy to navigate.",
 
-    skills: [
-      "UI/UX Design",
-      "Frontend Development",
-      "Wireframing",
-      "Prototyping",
-      "Responsive Web Design",
-      "UI Implementation",
-    ],
+  outcomes:
+    "Contributed to the development of a web-based storage and moving service platform that connects customer booking activities with administrative service management.",
 
-    tools: [
-      "Figma",
-      "Visual Studio Code",
-      "Git",
-      "GitHub",
-    ],
+  skills: [
+    "Frontend Development",
+    "UI Implementation",
+    "UI/UX Design",
+    "Responsive Web Design",
+    "System Requirements Understanding",
+    "Team Collaboration",
+  ],
 
-    features: [
-      "User-Centered Interface Design",
-      "Responsive Web Layout",
-      "Structured Page Navigation",
-      "Consistent Visual Components",
-      "Functional Frontend Implementation",
-    ],
+  tools: [
+    "Figma",
+    "Visual Studio Code",
+    "Git",
+    "GitHub",
+  ],
 
-    image: "/images/projects/stora.png",
-    thumbnail: "/images/projects/stora.png",
-    liveUrl: PROJECT_LINKS.STORA.liveUrl,
-    githubUrl: PROJECT_LINKS.STORA.githubUrl,
-    detailUrl: PROJECT_LINKS.STORA.detailUrl,
-    projectUrl: PROJECT_LINKS.STORA.liveUrl,
-  },
+  features: [
+    "Customer Registration & Login",
+    "Storage & Moving Service Booking",
+    "Service Cost Estimation Calculator",
+    "Online Payment",
+    "Order Status Tracking",
+    "Storage Partner Registration",
+    "Order & Partner Management (Admin)",
+  ],
+
+  image: "/images/projects/stora.png",
+  thumbnail: "/images/projects/stora.png",
+  liveUrl: PROJECT_LINKS.STORA.liveUrl,
+  githubUrl: PROJECT_LINKS.STORA.githubUrl,
+  detailUrl: PROJECT_LINKS.STORA.detailUrl,
+  projectUrl: PROJECT_LINKS.STORA.liveUrl,
+},
 
   // =========================================================
   // PROJECT 04 — NARVION
@@ -360,50 +378,49 @@ export const projects: ProjectItem[] = [
     id: "narvion-brand-business",
     projectNumber: "PROJECT 04",
     title: "NARVION — Digital Technology",
-    category: "Business Concept & Brand Development",
+    category: "Business Planning & Brand Development",
     role: "Business Concept Developer & Brand Designer",
     myRole: "Business Planning, Brand Identity & Visual Design",
 
     description:
-      "A digital technology company concept developed through business planning, service structuring, and brand identity design. The project focuses on establishing a clear business direction and a consistent visual identity.",
+      "A digital technology business concept developed through business planning, service development, and brand identity design to establish a clear business direction and professional brand presence.",
 
     shortDescription:
-      "Developing a digital technology business concept and brand identity through business planning, service development, and visual branding.",
+      "Developed a digital technology business concept through service planning, business strategy, organizational planning, and visual brand identity.",
 
     overview:
-      "NARVION — Digital Technology is a business concept project focused on establishing a professional digital technology company identity. The project combines business concept development, service planning, brand positioning, and visual identity design to create a consistent foundation for the company's presentation.",
+      "NARVION — Digital Technology is a business concept project focused on developing a technology service company. The project explores business opportunities in digital solutions through service planning, business strategy, organizational structure, and brand identity development.",
 
     contributions: [
-      "Developed the company's business concept and positioning.",
-      "Contributed to business planning and digital technology service structuring.",
-      "Designed the brand's visual identity and creative direction.",
-      "Explored visual elements, including color palettes and typography.",
+      "Contributed to the development of the company's business concept and positioning.",
+      "Participated in identifying and structuring digital technology service offerings.",
+      "Developed visual brand identity and creative direction.",
+      "Explored color palettes, typography, and visual communication elements.",
       "Prepared company profile and business presentation materials.",
     ],
 
     responsibilities: [
-      "Developed the business concept and company positioning.",
-      "Structured digital technology service offerings.",
-      "Designed and refined brand identity elements.",
+      "Developed and refined the business concept.",
+      "Structured proposed digital technology services.",
+      "Contributed to business planning and organizational structure.",
+      "Designed brand identity and visual communication materials.",
       "Selected color palettes and typography directions.",
-      "Created brand communication and presentation materials.",
-      "Organized business information into a professional company profile.",
+      "Organized company information into presentation materials.",
     ],
 
     challenges:
-      "Establishing a distinctive brand identity while ensuring alignment between the company's business concept and service offerings. This was approached through visual exploration, consistent brand direction, and structured business planning.",
+      "Aligning the business concept, proposed services, and visual identity into a consistent company profile. This involved balancing business planning with visual communication and brand positioning.",
 
     outcomes:
-      "Developed a digital technology company concept supported by a consistent brand identity, structured service offerings, and professional business presentation materials.",
+      "Contributed to a structured digital technology business concept supported by defined service offerings, organizational planning, and a consistent visual brand identity.",
 
     skills: [
       "Business Concept Development",
       "Business Planning",
+      "Service Development",
+      "Organizational Planning",
       "Brand Identity Design",
-      "Visual Branding",
-      "Graphic Design",
-      "UI/UX Design",
-      "Creative Direction",
+      "Visual Communication",
     ],
 
     tools: [
@@ -413,9 +430,10 @@ export const projects: ProjectItem[] = [
 
     features: [
       "Business Concept and Company Positioning",
+      "Digital Technology Service Planning",
+      "Organizational Structure",
       "Brand Identity and Visual Direction",
       "Color Palette and Typography System",
-      "Digital Technology Service Planning",
       "Company Profile Development",
       "Business Presentation Design",
     ],
@@ -429,6 +447,7 @@ export const projects: ProjectItem[] = [
   },
 ];
 
+
 // =========================================================
 // EXPERIENCE & ORGANIZATION
 // =========================================================
@@ -440,34 +459,118 @@ export const experiences: ExperienceItem[] = [
     organization: "Screenshot Ilkom UNNES — Universitas Negeri Semarang",
     period: "March 2026 – December 2026",
     responsibilities: [
-      "Managed organizational budgeting, cash flow records, and financial reporting.",
-      "Coordinated fund allocation across divisions to ensure transparent accountability.",
+      "Prepared and managed activity budgets (RAB) to support organizational financial planning.",
+      "Managed organizational cash flow, including income, expenditures, and transaction records.",
+      "Monitored budget allocation and tracked financial activities using Google Sheets.",
+      "Prepared and organized financial accountability reports (SPJ) and supporting documentation.",
+      "Oversaw financial administration to maintain accurate records and accountability.",
     ],
     projectsInRole: [
       {
-        title: "Organizational Cash Flow & Budget Tracking System",
+        title: "Budget Planning & Allocation",
         description:
-          "Structured financial recording templates and monthly transparency reports across all working programs.",
-        roleOrOutput: "Financial Reporting & Budgeting",
+          "Prepared and managed activity budgets (RAB), including expense planning and budget allocation for organizational programs.",
+        roleOrOutput: "Budget Planning & Financial Allocation",
+      },
+      {
+        title: "Cash & Transaction Management",
+        description:
+          "Managed organizational cash records, monitored income and expenditures, and maintained transaction records using Google Sheets.",
+        roleOrOutput: "Cash Management & Transaction Tracking",
+      },
+      {
+        title: "Financial Accountability Reporting",
+        description:
+          "Prepared financial accountability reports (SPJ) and organized supporting records to ensure accurate financial documentation.",
+        roleOrOutput: "Financial Reporting & Documentation",
+      },
+      {
+        title: "Financial Recapitulation & Monitoring",
+        description:
+          "Maintained financial recapitulations and monitored budget utilization to support organizational financial oversight.",
+        roleOrOutput: "Financial Monitoring & Google Sheets",
       },
     ],
-    highlights: "Maintained structured and transparent financial documentation.",
+    highlights: "Managed end-to-end organizational financial operations, covering budget planning (RAB), cash management, transaction tracking, and financial accountability reporting (SPJ) using Google Sheets.",
+    bgImage: "/images/experience/bg-treasurer.png",
     visualDocs: [],
     certificateTitle: "",
     certificateUrl: "",
   },
   {
     id: "exp-2",
-    type: "Committee & Design",
+    type: "Organization",
+    role: "Journalism Expert Staff",
+    organization: "Screenshot Ilkom UNNES — Universitas Negeri Semarang",
+    period: "March 2025 – December 2025",
+    responsibilities: [
+      "Conducted on-site coverage of campus events and organizational activities.",
+      "Interviewed sources and gathered information for journalistic content.",
+      "Researched and wrote editorial articles for digital publications.",
+      "Contributed to the creation and publication of digital e-zines, including journalistic and technology-related content.",
+    ],
+    projectsInRole: [],
+    highlights: "Contributed to digital journalism through event coverage, interviews, editorial writing, and e-zine publications.",
+    bgImage: "/images/experience/bg-jurnalistik.png",
+    visualDocs: [
+      {
+        title:
+          "E-Zine Edition 1 — Melihat Dunia dengan Lensa: Antara Prestasi, Teknologi, dan Imaji",
+        imageUrl: "/images/experience/jurnalistik-1.jpg",
+        caption:
+          "Explores various perspectives on achievements, technological developments, and visual creativity, highlighting how technology and innovation shape modern life.",
+        url: "https://online.anyflip.com/sstkp/poij/mobile/index.html",
+      },
+      {
+        title:
+          "E-Zine Edition 2 — Melihat Kota dan Kreativitas: Inovasi, Kolaborasi, dan Ekspresi Visual",
+        imageUrl: "/images/experience/jurnalistik-2.png",
+        caption:
+          "Explores the Smart City concept, DKV ScreenShot's creative activities, and the INTERFACE 2025 event for new Computer Science students.",
+        url: "https://online.anyflip.com/sstkp/bsmx/mobile/index.html",
+      },
+      {
+        title:
+          "E-Zine Edition 3 — Mengenal Teknologi, Kreativitas, dan Dunia Jurnalistik",
+        imageUrl: "/images/experience/jurnalistik-3.png",
+        caption:
+          "Features discussions on Coretax, introduces I-Secret, and explores the roles of the Journalism Division through visual storytelling.",
+        url: "https://online.anyflip.com/sstkp/eqyi/mobile/index.html",
+      },
+      {
+        title: "Event Coverage — Lentera Kasih 2025 (HIMA Ilkom UNNES)",
+        imageUrl: "/images/experience/jurnalistik-4.png", 
+        caption:
+          "Covered Lentera Kasih 2025, a social outreach and charity event organized by HIMA Ilkom UNNES at Panti Asuhan Al-Qadri Semarang, documenting community engagement and key moments.",
+        url: "https://youtu.be/O7R9DEnfo0A?si=9B36eheNRWqCPRAh", 
+      },
+      {
+        title: "Show Up Vol. 3 — Nutritionists in the Free Nutritious Meal (MBG) Program",
+        imageUrl: "/images/experience/jurnalistik-5.png", 
+        caption:
+          "Examines the public debate surrounding Deputy Speaker Cucun Ahmad Syamsurijal's controversial statement on whether nutritionists are needed in Indonesia's Free Nutritious Meal (MBG) program and why the issue went viral.",
+        url: "https://www.instagram.com/reel/DSCucIHCaRP/?gwpx=MTlpczIzMmxqeWNodg==", 
+      },
+    ],
+    certificateTitle: "Certificate of Participation",
+    certificateUrl:
+      "https://drive.google.com/file/d/1ROdoIs-cY13WFvb8XmBnHLfddFGoX2gC/view?usp=sharing",
+  },
+  {
+    id: "exp-3",
+    type: "Media & Creative Volunteer",
     role: "Publication, Decoration & Documentation (PDD)",
     organization: "September MIPA — Universitas Negeri Semarang",
     period: "September 2025 – December 2025",
     responsibilities: [
-      "Designed visual publication assets, event posters, feeds, and digital media content for September MIPA.",
-      "Documented event activities and maintained cohesive visual branding across publication channels.",
+      "Captured on-site event activities through real-time photo documentation.",
+      "Created live reports to share event updates with the audience.",
+      "Designed social media feed posts and visual publication materials.",
+      "Supported event documentation and visual communication across publication channels.",
     ],
     projectsInRole: [],
-    highlights: "Delivered visual design and publication materials for September MIPA.",
+    highlights: "Delivered real-time event documentation, live reporting, and social media visual designs for September MIPA.",
+    bgImage: "/images/experience/bg-sepmip.png",
     visualDocs: [
       {
         title: "Awarding Ceremony Publication — September MIPA",
@@ -497,91 +600,59 @@ export const experiences: ExperienceItem[] = [
           "Presented the event highlights and memorable moments through an after-movie video recap.",
         url: "https://www.instagram.com/reel/Damk2N6JU36/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
       },
+      {
+        title: "Live Event Reporting & Coverage",
+        imageUrl: "/images/experience/september-mipa-live-report.jpeg",
+        caption:
+          "Conducting real-time live reporting on-site during September MIPA to deliver engaging updates and digital coverage across the event's official social media channels.",
+        url: "",
+      },
     ],
     certificateTitle: "Certificate of Committee — September MIPA",
     certificateUrl:
       "https://drive.google.com/file/d/1KB9srz3JUsshW6kUpwWbxx02HSiyTuOa/view?usp=sharing",
   },
   {
-    id: "exp-3",
-    type: "Committee & Design",
+    id: "exp-4",
+    type: "Media & Creative Volunteer",
     role: "Publication, Decoration & Documentation (PDD)",
     organization: "Bitcamp — Universitas Negeri Semarang",
     period: "April 2025 – May 2025",
     responsibilities: [
-      "Created promotional visual materials, social media graphics, and event branding assets for Bitcamp.",
-      "Collaborated with the committee team to align visual communication with event themes.",
+      "Captured event activities through on-site photo documentation.",
+      "Created live reports to communicate event highlights and updates.",
+      "Designed committee identification cards (ID cards) for event participants or committee members.",
+      "Supported visual communication and event publication needs.",
     ],
     projectsInRole: [],
-    highlights: "Produced event visual designs and promotional assets for Bitcamp.",
+    highlights: "Supported event publication through on-site documentation, live reporting, and committee ID card design.",
+    bgImage: "/images/experience/bg-bitcamp.png",
     visualDocs: [
       {
-        title: "Bitcamp Key Visual & Promotional Poster",
-        imageUrl: "https://placehold.co/800x1000/102A43/DBEAFE?text=Bitcamp+Poster",
-        caption: "Promotional poster designed for Bitcamp participant registration.",
-        url: "",
+        title: "Bitcamp Official ID Card — Front Design",
+        imageUrl: "/images/experience/bitcamp-1.png",
+        caption:
+          "Designed the front layout of the official committee and participant ID card for Bitcamp, establishing a clean visual hierarchy and cohesive event branding.",
+        url: "https://drive.google.com/file/d/1f3BW-2DTpSxeBsRxcfRDlEVxkBpeuTDD/view?usp=sharing",
       },
       {
-        title: "Social Media Countdown & Teaser",
-        imageUrl: "https://placehold.co/800x800/102A43/DBEAFE?text=Social+Media+Kit",
-        caption: "Countdown and event announcement visual series for Instagram.",
-        url: "",
+        title: "Bitcamp Official ID Card — Back Design",
+        imageUrl: "/images/experience/bitcamp-2.png",
+        caption:
+          "Created the reverse side of the Bitcamp ID card, integrating event guidelines, emergency contact details, and aligned brand elements for functional clarity.",
+        url: "https://drive.google.com/file/d/10vBvzeHzfBgI4bkuwX0iLCc7CeY5ji7j/view?usp=sharing",
       },
       {
-        title: "Participant Guide & Digital Banner",
-        imageUrl: "https://placehold.co/1200x800/102A43/DBEAFE?text=Digital+Banner",
-        caption: "Technical information banner and participant guide design.",
+        title: "On-Site Event Documentation",
+        imageUrl: "/images/experience/bitcamp-3.jpeg",
+        caption:
+          "Capturing key moments and crowd dynamics on camera during Bitcamp sessions as part of the Publication, Decoration, and Documentation (PDD) team.",
         url: "",
       },
     ],
     certificateTitle: "Certificate of Committee — Bitcamp",
     certificateUrl:
       "https://drive.google.com/file/d/1UTH_zlVIDXdtEUOy8SwWWfFGBWQAzxX4/view?usp=sharing",
-  },
-  {
-    id: "exp-4",
-    type: "Journalism & Editorial",
-    role: "Journalism Expert Staff",
-    organization: "Screenshot Ilkom UNNES — Universitas Negeri Semarang",
-    period: "March 2025 – December 2025",
-    responsibilities: [
-      "Researched, interviewed, and wrote editorial articles and campus event coverage.",
-      "Collaborated with the editorial team to publish digital ezine and technology articles.",
-    ],
-    projectsInRole: [
-      {
-        title:
-          "E-Zine Edition 1 — Melihat Dunia dengan Lensa: Antara Prestasi, Teknologi, dan Imaji",
-        description:
-          "Explores various perspectives on achievements, technological developments, and visual creativity, highlighting how technology and innovation shape modern life.",
-        roleOrOutput: "Digital E-Zine",
-        url: "https://online.anyflip.com/sstkp/poij/mobile/index.html",
-        linkLabel: "Read E-Zine 1",
-      },
-      {
-        title:
-          "E-Zine Edition 2 — Melihat Kota dan Kreativitas: Inovasi, Kolaborasi, dan Ekspresi Visual",
-        description:
-          "Explores the Smart City concept, DKV ScreenShot's creative activities, and the INTERFACE 2025 event for new Computer Science students.",
-        roleOrOutput: "Digital E-Zine",
-        url: "https://online.anyflip.com/sstkp/bsmx/mobile/index.html",
-        linkLabel: "Read E-Zine 2",
-      },
-      {
-        title:
-          "E-Zine Edition 3 — Mengenal Teknologi, Kreativitas, dan Dunia Jurnalistik",
-        description:
-          "Features discussions on Coretax, introduces I-Secret, and explores the roles of the Journalism Division through visual storytelling.",
-        roleOrOutput: "Digital E-Zine",
-        url: "https://online.anyflip.com/sstkp/eqyi/mobile/index.html",
-        linkLabel: "Read E-Zine 3",
-      },
-    ],
-    highlights: "Published engaging journalistic pieces and student-focused articles.",
-    visualDocs: [],
-    certificateTitle: "Certificate of Participation",
-    certificateUrl:
-      "https://drive.google.com/file/d/1ROdoIs-cY13WFvb8XmBnHLfddFGoX2gC/view?usp=sharing",
   },
 ];
 
@@ -601,41 +672,42 @@ export const certifications: CertificationItem[] = [
 // =========================================================
 // SKILLS & TOOLS
 // =========================================================
+
 export const technicalSkills: SkillItem[] = [
   {
-    name: "System Analysis & Design",
+    name: "System Analysis & Requirements",
     description:
-      "Analyzing business workflows, requirements modeling, and designing structured information systems.",
+      "Understanding business processes, identifying system requirements, and translating user needs into structured system solutions.",
     iconName: "Network",
   },
   {
-    name: "Data Analytics & Visualization",
+    name: "Data Analysis & Research",
     description:
-      "Processing datasets, extracting actionable insights, and presenting clear analytical reports.",
+      "Exploring datasets, conducting data analysis, and interpreting findings to support research and decision-making.",
     iconName: "BarChart3",
   },
   {
-    name: "Web & Frontend Development",
+    name: "Web Development",
     description:
-      "Building responsive, modern web interfaces and database-driven information systems.",
+      "Developing web interfaces and implementing frontend and backend functionalities for information system projects.",
     iconName: "Code2",
   },
   {
-    name: "UI/UX & Brand Design",
+    name: "UI/UX & Visual Design",
     description:
-      "Designing intuitive user interfaces, visual identities, and engaging publication assets.",
+      "Creating user interface designs, wireframes, prototypes, and visual materials for digital products and publications.",
     iconName: "Layout",
   },
   {
-    name: "Database Management",
+    name: "Database & Data Management",
     description:
-      "Structuring relational databases, SQL querying, and maintaining data integrity.",
+      "Working with relational databases, managing structured data, and performing basic database operations using MySQL.",
     iconName: "Database",
   },
   {
-    name: "Financial Budgeting & Reporting",
+    name: "Financial Administration & Reporting",
     description:
-      "Managing organizational cash flow records, budget allocation, and transparent financial reports.",
+      "Managing organizational budgets, cash records, transaction tracking, and financial accountability reports using Google Sheets.",
     iconName: "Wallet",
   },
 ];
@@ -643,17 +715,17 @@ export const technicalSkills: SkillItem[] = [
 export const toolsList: ToolItem[] = [
   {
     name: "Figma",
-    category: "UI/UX & Prototyping",
+    category: "UI/UX Design & Prototyping",
     iconName: "Figma",
   },
   {
-    name: "VS Code",
+    name: "Visual Studio Code",
     category: "Code Editor",
     iconName: "Code2",
   },
   {
     name: "MySQL",
-    category: "Database",
+    category: "Database Management",
     iconName: "Database",
   },
   {
@@ -663,22 +735,22 @@ export const toolsList: ToolItem[] = [
   },
   {
     name: "Canva",
-    category: "Graphic Design",
+    category: "Graphic Design & Publication",
     iconName: "Palette",
   },
   {
-    name: "Microsoft Excel",
-    category: "Data & Finance",
+    name: "Google Sheets",
+    category: "Data & Financial Management",
     iconName: "FileSpreadsheet",
   },
   {
-    name: "Notion / Docs",
-    category: "Editorial & Documentation",
+    name: "Microsoft Office",
+    category: "Productivity & Documentation",
     iconName: "FileText",
   },
   {
-    name: "CapCut / Premiere",
-    category: "Media & Video",
+    name: "CapCut",
+    category: "Video Editing & Content Creation",
     iconName: "Film",
   },
 ];
