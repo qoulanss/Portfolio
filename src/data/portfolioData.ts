@@ -507,39 +507,36 @@ export const experiences: ExperienceItem[] = [
     type: "Committee & Design",
     role: "Publication, Decoration & Documentation (PDD)",
     organization: "Bitcamp — Universitas Negeri Semarang",
-    period: "April 2025 - May 2025",
+    period: "April 2025 – May 2025",
     responsibilities: [
       "Created promotional visual materials, social media graphics, and event branding assets for Bitcamp.",
       "Collaborated with the committee team to align visual communication with event themes.",
     ],
-    projectsInRole: [
-      {
-        title: "Bitcamp Promotional Kit & Visual Assets",
-        description:
-          "Designed promotional posters, participant guides, and digital banners tailored to Bitcamp's technology theme.",
-        roleOrOutput: "Visual Design & Creative Assets",
-      },
-    ],
+    projectsInRole: [],
     highlights: "Produced event visual designs and promotional assets for Bitcamp.",
     visualDocs: [
       {
         title: "Bitcamp Key Visual & Promotional Poster",
-        imageUrl: "https://placehold.co/800x1000/0f172a/38bdf8?text=Bitcamp+Poster",
-        caption: "Poster promosi pendaftaran peserta Bitcamp bertema teknologi.",
+        imageUrl: "https://placehold.co/800x1000/102A43/DBEAFE?text=Bitcamp+Poster",
+        caption: "Promotional poster designed for Bitcamp participant registration.",
+        url: "",
       },
       {
         title: "Social Media Countdown & Teaser",
-        imageUrl: "https://placehold.co/800x800/1e293b/60a5fa?text=Social+Media+Kit",
-        caption: "Materi publikasi countdown dan informasi acara di Instagram.",
+        imageUrl: "https://placehold.co/800x800/102A43/DBEAFE?text=Social+Media+Kit",
+        caption: "Countdown and event announcement visual series for Instagram.",
+        url: "",
       },
       {
         title: "Participant Guide & Digital Banner",
-        imageUrl: "https://placehold.co/1200x800/0f172a/93c5fd?text=Digital+Banner",
-        caption: "Desain banner informasi teknis dan panduan peserta.",
+        imageUrl: "https://placehold.co/1200x800/102A43/DBEAFE?text=Digital+Banner",
+        caption: "Technical information banner and participant guide design.",
+        url: "",
       },
     ],
     certificateTitle: "Certificate of Committee — Bitcamp",
-    certificateUrl: "https://drive.google.com/file/d/1UTH_zlVIDXdtEUOy8SwWWfFGBWQAzxX4/view?usp=sharing",
+    certificateUrl:
+      "https://drive.google.com/file/d/1UTH_zlVIDXdtEUOy8SwWWfFGBWQAzxX4/view?usp=sharing",
   },
   {
     id: "exp-4",
@@ -556,7 +553,7 @@ export const experiences: ExperienceItem[] = [
         title:
           "E-Zine Edition 1 — Melihat Dunia dengan Lensa: Antara Prestasi, Teknologi, dan Imaji",
         description:
-          "This e-zine explores various perspectives on the world through achievements, technological developments, and visual creativity. It presents interesting insights and information in an engaging way, highlighting how technology, innovation, and imagination shape our modern lives.",
+          "Explores various perspectives on achievements, technological developments, and visual creativity, highlighting how technology and innovation shape modern life.",
         roleOrOutput: "Digital E-Zine",
         url: "https://online.anyflip.com/sstkp/poij/mobile/index.html",
         linkLabel: "Read E-Zine 1",
@@ -565,7 +562,7 @@ export const experiences: ExperienceItem[] = [
         title:
           "E-Zine Edition 2 — Melihat Kota dan Kreativitas: Inovasi, Kolaborasi, dan Ekspresi Visual",
         description:
-          "This e-magazine explores the concept of Smart City, highlighting the collaboration between technology and nature in creating sustainable urban environments. It also features DKV ScreenShot's creative activities, programs, and organizational insights, as well as the INTERFACE 2025 event, which emphasizes solidarity, collaboration, and positive experiences for new Computer Science students.",
+          "Explores the Smart City concept, DKV ScreenShot's creative activities, and the INTERFACE 2025 event for new Computer Science students.",
         roleOrOutput: "Digital E-Zine",
         url: "https://online.anyflip.com/sstkp/bsmx/mobile/index.html",
         linkLabel: "Read E-Zine 2",
@@ -574,7 +571,7 @@ export const experiences: ExperienceItem[] = [
         title:
           "E-Zine Edition 3 — Mengenal Teknologi, Kreativitas, dan Dunia Jurnalistik",
         description:
-          "This e-magazine features informative discussions about Coretax, introduces I-Secret, and explores the activities and roles of the Journalism Division. Through a combination of educational content, organizational insights, and visual storytelling, it provides readers with new knowledge and perspectives on technology, creativity, and journalism.",
+          "Features discussions on Coretax, introduces I-Secret, and explores the roles of the Journalism Division through visual storytelling.",
         roleOrOutput: "Digital E-Zine",
         url: "https://online.anyflip.com/sstkp/eqyi/mobile/index.html",
         linkLabel: "Read E-Zine 3",
