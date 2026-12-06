@@ -85,7 +85,7 @@ export const personalInfo = {
   role: "Information Systems Student",
   tagline: "Turning Ideas Into Meaningful Digital Solutions.",
   aboutDescription:
-    "I am an Information Systems student at Universitas Negeri Semarang with a strong interest in system analysis, data analytics, and IT project management. Throughout my academic journey, I have explored various aspects of information technology, from analyzing business processes and designing information systems to developing web applications and working with databases I enjoy combining analytical thinking, technical skills, and creativity to understand problems and develop practical digital solutions. I am continuously learning and seeking opportunities to grow through academic projects, organizational experiences, and collaborative work",
+    "I am an Information Systems student at Universitas Negeri Semarang with a strong interest in system analysis, data analytics, and IT project management. Throughout my academic journey, I have explored various aspects of information technology, from analyzing business processes and designing information systems to developing web applications and working with databases. I enjoy combining analytical thinking, technical skills, and creativity to understand problems and develop practical digital solutions. I am continuously learning and seeking opportunities to grow through academic projects, organizational experiences, and collaborative work",
   email: "qoulansadida@gmail.com",
   linkedin: "https://www.linkedin.com/in/qoulan-sadida-a43b92321/",
   github: "https://github.com/qoulanss",
@@ -659,10 +659,10 @@ export const experiences: ExperienceItem[] = [
 export const certifications: CertificationItem[] = [
   {
     id: "cert-oracle-genai",
-    title: "Oracle Cloud Infrastructure Generative AI Certified Professional",
+    title: "Oracle Cloud Infrastructure 2025 Certified Generative AI Professional",
     issuer: "Oracle",
-    issuedDate: "2025",
-    validUntil: "2027",
+    issuedDate: "October 29, 2025",
+    validUntil: "October 29, 2027",
     certificateUrl:
       "https://drive.google.com/file/d/1qF4R_2kY3ny0504O-i55O6SP9ve1cpjL/view?usp=sharing",
     isPlaceholder: false,
